@@ -6345,7 +6345,7 @@
     {
       "id": "ep-ch03-06",
       "concept_id": "reversibility-of-mental-operations",
-      "status": "ready",
+      "status": "published",
       "topic": "能顺着想，也能倒着想",
       "quote": {
         "zh-Hans": "“把橡皮泥搓成长条，还能再揉回原来的球。”这种在脑中把变化倒推回去的能力，在皮亚杰理论中叫作可逆性。它关注的是孩子能否理解过程可以还原，而不只是记住操作顺序。",
@@ -6377,7 +6377,9 @@
         "publication_approved": true,
         "reviewed_at": "2026-11-16",
         "approval": "User approved Chinese text and seven photos; translations reviewed by editor"
-      }
+      },
+      "published_date": "2026-11-29",
+      "published_at": "2026-11-29T02:42:16Z"
     },
     {
       "id": "ep-ch03-07",

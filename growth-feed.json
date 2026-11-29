@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-11-28T03:35:11Z",
-  "today_id": "2026-11-28",
+  "updated_at": "2026-11-29T02:42:16Z",
+  "today_id": "2026-11-29",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -3618,6 +3618,53 @@
       },
       "content_id": "ep-ch03-05",
       "concept_id": "conservation-of-quantity"
+    },
+    {
+      "id": "2026-11-29",
+      "date": "2026-11-29",
+      "quote": {
+        "zh-Hans": "“把橡皮泥搓成长条，还能再揉回原来的球。”这种在脑中把变化倒推回去的能力，在皮亚杰理论中叫作可逆性。它关注的是孩子能否理解过程可以还原，而不只是记住操作顺序。",
+        "en": "A piece of clay rolled into a long shape can be rolled back into the original ball. Mentally reversing a transformation like this is called reversibility in Piaget's theory. It concerns understanding that a process can be undone, not merely remembering the order of the steps.",
+        "ja": "長く伸ばした粘土は、また元の丸い形に戻せます。このように変化を頭の中で逆にたどる力を、ピアジェの理論では可逆性と呼びます。手順を覚えるだけでなく、過程を逆に戻せると理解することです。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-11-29.jpg",
+      "image_filename": "2026-11-29.jpg",
+      "image_path": "images/2026-11-29.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "3. Student development",
+        "pages": "48–49",
+        "pdf_pages": "48–49",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; application extensions identified in source_summary; not a direct quotation."
+      },
+      "source_summary": "教材可逆性与粘土还原例。无额外家庭干预主张；经典理论非统一年龄规律。增量是心理操作反向还原，区别于第5条总量不变及旧稿分解任务。",
+      "practical_takeaway": "",
+      "topic": "能顺着想，也能倒着想",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "29254418",
+        "photographer": "Himanshu Bag",
+        "url": "https://www.pexels.com/photo/dramatic-mountain-sunrise-over-cloudy-peaks-29254418/",
+        "perceptual_hash": "1020303c20001811",
+        "width": 1440,
+        "height": 2160
+      },
+      "content_id": "ep-ch03-06",
+      "concept_id": "reversibility-of-mental-operations"
     }
   ]
 }
