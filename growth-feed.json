@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T02:42:16Z",
-  "today_id": "2026-11-29",
+  "updated_at": "2026-11-30T02:59:32Z",
+  "today_id": "2026-11-30",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -3665,6 +3665,53 @@
       },
       "content_id": "ep-ch03-06",
       "concept_id": "reversibility-of-mental-operations"
+    },
+    {
+      "id": "2026-11-30",
+      "date": "2026-11-30",
+      "quote": {
+        "zh-Hans": "能讨论“假如……会怎样”，体现了一类抽象推理能力。但在皮亚杰理论中，这类能力主要涉及逻辑与科学问题，不能据此判断孩子的音乐、运动或人际能力，也不保证他有学习动力。",
+        "en": "Discussing what might happen in a hypothetical situation shows a form of abstract reasoning. In Piaget's theory, this mainly concerns logical and scientific problems. It does not establish a child's musical, athletic, or interpersonal abilities, nor does it guarantee motivation to learn.",
+        "ja": "「もし……だったら」と考えられることは、抽象的な推論の一つです。ただし、ピアジェの理論が扱うのは主に論理や科学の問題です。それだけで音楽、運動、対人関係の力は判断できず、学習意欲があるとも限りません。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-11-30.jpg",
+      "image_filename": "2026-11-30.jpg",
+      "image_path": "images/2026-11-30.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "3. Student development",
+        "pages": "50",
+        "pdf_pages": "50",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; application extensions identified in source_summary; not a direct quotation."
+      },
+      "source_summary": "教材明确形式运算主要是科学推理，不保证动机、运动音乐艺术等能力，随后转社会理论。人际能力为适用范围解释，不是研究效果；与学习领域多样性不同，增量为特定认知理论解释边界。",
+      "practical_takeaway": "",
+      "topic": "抽象推理不是能力的全部",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "40937202",
+        "photographer": "Matheus Bertelli",
+        "url": "https://www.pexels.com/photo/misty-mountain-landscape-at-sunrise-40937202/",
+        "perceptual_hash": "07070f0f05050913",
+        "width": 1440,
+        "height": 960
+      },
+      "content_id": "ep-ch03-07",
+      "concept_id": "formal-reasoning-domain-limits"
     }
   ]
 }

@@ -6384,7 +6384,7 @@
     {
       "id": "ep-ch03-07",
       "concept_id": "formal-reasoning-domain-limits",
-      "status": "ready",
+      "status": "published",
       "topic": "抽象推理不是能力的全部",
       "quote": {
         "zh-Hans": "能讨论“假如……会怎样”，体现了一类抽象推理能力。但在皮亚杰理论中，这类能力主要涉及逻辑与科学问题，不能据此判断孩子的音乐、运动或人际能力，也不保证他有学习动力。",
@@ -6416,7 +6416,9 @@
         "publication_approved": true,
         "reviewed_at": "2026-11-16",
         "approval": "User approved Chinese text and seven photos; translations reviewed by editor"
-      }
+      },
+      "published_date": "2026-11-30",
+      "published_at": "2026-11-30T02:59:32Z"
     },
     {
       "id": "ep-ch03-08",
