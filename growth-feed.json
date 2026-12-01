@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T02:59:32Z",
-  "today_id": "2026-11-30",
+  "updated_at": "2026-12-01T10:14:44Z",
+  "today_id": "2026-12-01",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -3712,6 +3712,53 @@
       },
       "content_id": "ep-ch03-07",
       "concept_id": "formal-reasoning-domain-limits"
+    },
+    {
+      "id": "2026-12-01",
+      "date": "2026-12-01",
+      "quote": {
+        "zh-Hans": "孩子坚持自己穿衣，却穿得慢、容易出错，并不矛盾。埃里克森的自主性理论指出，幼儿正在尝试自己掌控日常生活。大人需要给孩子足够的耐心和练习机会，在必要时帮一把，而不是急着代劳。",
+        "en": "A child may insist on dressing independently yet struggle or make mistakes. In Erikson's account of autonomy, young children are trying to take charge of daily life. Adults can offer patience and opportunities to practise, helping when needed rather than rushing to take over.",
+        "ja": "自分で着替えたいのに、時間がかかったり間違えたりしても矛盾ではありません。エリクソンの自律性の理論では、幼児は日常生活を自分で担おうとしています。大人は急いで代わりにするより、辛抱強く練習の機会をつくり、必要なときに手を貸します。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-01.jpg",
+      "image_filename": "2026-12-01.jpg",
+      "image_path": "images/2026-12-01.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "3. Student development",
+        "pages": "52",
+        "pdf_pages": "52",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; application extensions identified in source_summary; not a direct quotation."
+      },
+      "source_summary": "Textbook account of autonomy-before-self-care-proficiency. Classical theoretical interpretation, not a claim of experimentally proven parenting effects. Concrete family examples and parent-facing implications are adaptations. No universal age deadline or diagnosis is implied.",
+      "practical_takeaway": "",
+      "topic": "自主不等于已经熟练",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "7473777",
+        "photographer": "Yunus Tug",
+        "url": "https://www.pexels.com/photo/7473777/",
+        "perceptual_hash": "1b19031f2ff9f716",
+        "width": 1440,
+        "height": 2160
+      },
+      "content_id": "ep-ch03-08",
+      "concept_id": "autonomy-before-self-care-proficiency"
     }
   ]
 }

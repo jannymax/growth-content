@@ -6423,7 +6423,7 @@
     {
       "id": "ep-ch03-08",
       "concept_id": "autonomy-before-self-care-proficiency",
-      "status": "ready",
+      "status": "published",
       "topic": "自主不等于已经熟练",
       "quote": {
         "zh-Hans": "孩子坚持自己穿衣，却穿得慢、容易出错，并不矛盾。埃里克森的自主性理论指出，幼儿正在尝试自己掌控日常生活。大人需要给孩子足够的耐心和练习机会，在必要时帮一把，而不是急着代劳。",
@@ -6455,7 +6455,9 @@
         "publication_approved": true,
         "reviewed_at": "2026-11-23",
         "approval": "User approved revised Chinese and photographs; translations editor reviewed"
-      }
+      },
+      "published_date": "2026-12-01",
+      "published_at": "2026-12-01T10:14:44Z"
     },
     {
       "id": "ep-ch03-09",
