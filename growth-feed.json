@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T10:14:44Z",
-  "today_id": "2026-12-01",
+  "updated_at": "2026-12-02T17:04:07Z",
+  "today_id": "2026-12-03",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -3759,6 +3759,53 @@
       },
       "content_id": "ep-ch03-08",
       "concept_id": "autonomy-before-self-care-proficiency"
+    },
+    {
+      "id": "2026-12-03",
+      "date": "2026-12-03",
+      "quote": {
+        "zh-Hans": "孩子想用光积木搭一座城，家长可以说：“你想搭大城堡，但也要给别人留一些。”按埃里克森的主动性理论，帮助孩子调整做法，比让他觉得“有这个想法就是错的”，更能保留主动尝试的意愿。",
+        "en": "If a child wants every block to build a city, a parent can say, 'You want a big castle, but others need some blocks too.' Erikson's account of initiative suggests guiding the child's actions while preserving the wish to try, rather than making the wish itself seem wrong.",
+        "ja": "積み木を全部使って街を作りたい子には、「大きなお城を作りたいんだね。でも、ほかの子の分も残そう」と伝えられます。エリクソンの自主性の理論では、願い自体を悪いものにするより、やり方を調整する手助けが、自分から試す意欲を守ります。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-03.jpg",
+      "image_filename": "2026-12-03.jpg",
+      "image_path": "images/2026-12-03.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "3. Student development",
+        "pages": "52",
+        "pdf_pages": "52",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; application extensions identified in source_summary; not a direct quotation."
+      },
+      "source_summary": "Textbook account of initiative-desire-versus-action-limits. Classical theoretical interpretation, not a claim of experimentally proven parenting effects. Concrete family examples and parent-facing implications are adaptations. No universal age deadline or diagnosis is implied.",
+      "practical_takeaway": "",
+      "topic": "限制行为，不否定愿望",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "37366720",
+        "photographer": "Alex McKenna",
+        "url": "https://www.pexels.com/photo/37366720/",
+        "perceptual_hash": "990105296d4e37b7",
+        "width": 1440,
+        "height": 964
+      },
+      "content_id": "ep-ch03-09",
+      "concept_id": "initiative-desire-versus-action-limits"
     }
   ]
 }

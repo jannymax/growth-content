@@ -6462,7 +6462,7 @@
     {
       "id": "ep-ch03-09",
       "concept_id": "initiative-desire-versus-action-limits",
-      "status": "ready",
+      "status": "published",
       "topic": "限制行为，不否定愿望",
       "quote": {
         "zh-Hans": "孩子想用光积木搭一座城，家长可以说：“你想搭大城堡，但也要给别人留一些。”按埃里克森的主动性理论，帮助孩子调整做法，比让他觉得“有这个想法就是错的”，更能保留主动尝试的意愿。",
@@ -6494,7 +6494,9 @@
         "publication_approved": true,
         "reviewed_at": "2026-11-23",
         "approval": "User approved revised Chinese and photographs; translations editor reviewed"
-      }
+      },
+      "published_date": "2026-12-03",
+      "published_at": "2026-12-02T17:04:07Z"
     },
     {
       "id": "ep-ch03-10",
