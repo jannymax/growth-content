@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T17:04:07Z",
-  "today_id": "2026-12-03",
+  "updated_at": "2026-12-03T21:12:59Z",
+  "today_id": "2026-12-04",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -3806,6 +3806,53 @@
       },
       "content_id": "ep-ch03-09",
       "concept_id": "initiative-desire-versus-action-limits"
+    },
+    {
+      "id": "2026-12-04",
+      "date": "2026-12-04",
+      "quote": {
+        "zh-Hans": "以前拼不上的拼图，现在能独立完成；以前总要提醒的步骤，现在能自己记住。这些具体变化，让孩子体会到“我能做好”。埃里克森所说的勤奋感，就包含通过努力掌握技能后的这种满足。",
+        "en": "A puzzle once too difficult can now be completed alone; steps that needed reminders can now be remembered. Such changes give children a sense of competence. Erikson's concept of industry includes this satisfaction in mastering skills through effort.",
+        "ja": "以前はできなかったパズルを一人で完成させたり、声をかけられなくても手順を思い出せたりする。こうした変化から、子どもは「自分にもできる」と感じます。エリクソンの勤勉性には、努力して技能を身につけた満足感が含まれます。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-04.jpg",
+      "image_filename": "2026-12-04.jpg",
+      "image_path": "images/2026-12-04.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "3. Student development",
+        "pages": "52–53",
+        "pdf_pages": "52–53",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; application extensions identified in source_summary; not a direct quotation."
+      },
+      "source_summary": "Textbook account of industry-mastery-satisfaction. Classical theoretical interpretation, not a claim of experimentally proven parenting effects. Concrete family examples and parent-facing implications are adaptations. No universal age deadline or diagnosis is implied.",
+      "practical_takeaway": "",
+      "topic": "胜任感来自做成事情",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "19117542",
+        "photographer": "Abdullah Firat",
+        "url": "https://www.pexels.com/photo/19117542/",
+        "perceptual_hash": "070707320306c4f0",
+        "width": 1440,
+        "height": 960
+      },
+      "content_id": "ep-ch03-10",
+      "concept_id": "industry-mastery-satisfaction"
     }
   ]
 }

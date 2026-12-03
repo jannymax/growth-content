@@ -6501,7 +6501,7 @@
     {
       "id": "ep-ch03-10",
       "concept_id": "industry-mastery-satisfaction",
-      "status": "ready",
+      "status": "published",
       "topic": "胜任感来自做成事情",
       "quote": {
         "zh-Hans": "以前拼不上的拼图，现在能独立完成；以前总要提醒的步骤，现在能自己记住。这些具体变化，让孩子体会到“我能做好”。埃里克森所说的勤奋感，就包含通过努力掌握技能后的这种满足。",
@@ -6533,7 +6533,9 @@
         "publication_approved": true,
         "reviewed_at": "2026-11-23",
         "approval": "User approved revised Chinese and photographs; translations editor reviewed"
-      }
+      },
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-03T21:12:59Z"
     },
     {
       "id": "ep-ch03-11",
