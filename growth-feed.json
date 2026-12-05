@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T21:12:59Z",
-  "today_id": "2026-12-04",
+  "updated_at": "2026-12-05T03:10:20Z",
+  "today_id": "2026-12-05",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -3853,6 +3853,53 @@
       },
       "content_id": "ep-ch03-10",
       "concept_id": "industry-mastery-satisfaction"
+    },
+    {
+      "id": "2026-12-05",
+      "date": "2026-12-05",
+      "quote": {
+        "zh-Hans": "孩子练了很久，已经比以前做得好，却仍因一点小错被判为“不行”。在埃里克森的理论中，掌握技能的经历有助于建立胜任感；如果只有完美才算成功，孩子可能觉得自己怎么努力都不够好。",
+        "en": "A child may improve through practice yet be told the result is unacceptable because of one small mistake. In Erikson's theory, mastering skills supports competence. If only perfection counts as success, children may feel that no effort is ever enough.",
+        "ja": "長く練習して上達しても、小さな間違いだけで「だめ」と言われることがあります。エリクソンの理論では、技能を身につける経験が有能感を支えます。完璧でなければ成功と認められないと、いくら頑張っても足りないと感じるかもしれません。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-05.jpg",
+      "image_filename": "2026-12-05.jpg",
+      "image_path": "images/2026-12-05.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "3. Student development",
+        "pages": "53",
+        "pdf_pages": "53",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; application extensions identified in source_summary; not a direct quotation."
+      },
+      "source_summary": "Textbook account of perfection-undermines-competence. Classical theoretical interpretation, not a claim of experimentally proven parenting effects. Concrete family examples and parent-facing implications are adaptations. No universal age deadline or diagnosis is implied.",
+      "practical_takeaway": "",
+      "topic": "进步不必以完美为门槛",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "14732196",
+        "photographer": "Noel BAUZA",
+        "url": "https://www.pexels.com/photo/14732196/",
+        "perceptual_hash": "f9fd3e0747370f1f",
+        "width": 1440,
+        "height": 960
+      },
+      "content_id": "ep-ch03-11",
+      "concept_id": "perfection-undermines-competence"
     }
   ]
 }

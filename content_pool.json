@@ -6540,7 +6540,7 @@
     {
       "id": "ep-ch03-11",
       "concept_id": "perfection-undermines-competence",
-      "status": "ready",
+      "status": "published",
       "topic": "进步不必以完美为门槛",
       "quote": {
         "zh-Hans": "孩子练了很久，已经比以前做得好，却仍因一点小错被判为“不行”。在埃里克森的理论中，掌握技能的经历有助于建立胜任感；如果只有完美才算成功，孩子可能觉得自己怎么努力都不够好。",
@@ -6572,7 +6572,9 @@
         "publication_approved": true,
         "reviewed_at": "2026-11-23",
         "approval": "User approved revised Chinese and photographs; translations editor reviewed"
-      }
+      },
+      "published_date": "2026-12-05",
+      "published_at": "2026-12-05T03:10:20Z"
     },
     {
       "id": "ep-ch03-12",
