@@ -6579,7 +6579,7 @@
     {
       "id": "ep-ch03-12",
       "concept_id": "identity-role-experimentation",
-      "status": "ready",
+      "status": "published",
       "topic": "兴趣变化也可能是探索",
       "quote": {
         "zh-Hans": "孩子改变兴趣或未来打算，不一定只是缺乏坚持。埃里克森的身份认同理论认为，青少年会通过尝试不同角色，逐渐认识自己的兴趣、能力和价值观。改变方向，有时也是探索的一部分。",
@@ -6611,7 +6611,9 @@
         "publication_approved": true,
         "reviewed_at": "2026-11-23",
         "approval": "User approved revised Chinese and photographs; translations editor reviewed"
-      }
+      },
+      "published_date": "2026-12-06",
+      "published_at": "2026-12-06T02:49:48Z"
     },
     {
       "id": "ep-ch03-13",

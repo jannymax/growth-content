@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T03:10:20Z",
-  "today_id": "2026-12-05",
+  "updated_at": "2026-12-06T02:49:48Z",
+  "today_id": "2026-12-06",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -3900,6 +3900,53 @@
       },
       "content_id": "ep-ch03-11",
       "concept_id": "perfection-undermines-competence"
+    },
+    {
+      "id": "2026-12-06",
+      "date": "2026-12-06",
+      "quote": {
+        "zh-Hans": "孩子改变兴趣或未来打算，不一定只是缺乏坚持。埃里克森的身份认同理论认为，青少年会通过尝试不同角色，逐渐认识自己的兴趣、能力和价值观。改变方向，有时也是探索的一部分。",
+        "en": "Changing interests or future plans does not always mean a lack of persistence. Erikson's theory of identity describes adolescents trying different roles as they discover their interests, abilities, and values. Changing direction can be part of that exploration.",
+        "ja": "興味や将来の計画が変わるのは、必ずしも粘り強さがないからではありません。エリクソンのアイデンティティ理論では、青年はさまざまな役割を試し、自分の興味、能力、価値観を知っていきます。方向転換も、その探索の一部になり得ます。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-06.jpg",
+      "image_filename": "2026-12-06.jpg",
+      "image_path": "images/2026-12-06.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "3. Student development",
+        "pages": "53",
+        "pdf_pages": "53",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; application extensions identified in source_summary; not a direct quotation."
+      },
+      "source_summary": "Textbook account of identity-role-experimentation. Classical theoretical interpretation, not a claim of experimentally proven parenting effects. Concrete family examples and parent-facing implications are adaptations. No universal age deadline or diagnosis is implied.",
+      "practical_takeaway": "",
+      "topic": "兴趣变化也可能是探索",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "30736941",
+        "photographer": "Eva Hamitaj",
+        "url": "https://www.pexels.com/photo/30736941/",
+        "perceptual_hash": "00000071d8040cf9",
+        "width": 1440,
+        "height": 1960
+      },
+      "content_id": "ep-ch03-12",
+      "concept_id": "identity-role-experimentation"
     }
   ]
 }
