@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T01:38:12Z",
-  "today_id": "2026-12-06",
+  "updated_at": "2026-12-07T01:38:49Z",
+  "today_id": "2026-12-07",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -3994,6 +3994,53 @@
       },
       "content_id": "ep-ch03-12",
       "concept_id": "identity-role-experimentation"
+    },
+    {
+      "id": "2026-12-07",
+      "date": "2026-12-07",
+      "quote": {
+        "zh-Hans": "心理学中的身份认同理论强调，不同类型的榜样能为孩子认识自己提供参照。看到不同能力、职业和生活选择都可能有价值，孩子思考“我想成为谁”时，也会有更丰富的可能。",
+        "en": "Identity theory highlights how diverse role models can offer children reference points for understanding themselves. Seeing value in different abilities, careers, and ways of living expands the possibilities they can consider when asking who they want to become.",
+        "ja": "アイデンティティ理論は、多様な手本が子どもの自己理解の参考になると考えます。異なる能力、職業、生き方にも価値があると知ることで、「どんな人になりたいか」を考える選択肢が広がります。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-07.jpg",
+      "image_filename": "2026-12-07.jpg",
+      "image_path": "images/2026-12-07.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "3. Student development",
+        "pages": "53",
+        "pdf_pages": "53",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; application extensions identified in source_summary; not a direct quotation."
+      },
+      "source_summary": "Textbook account of identity-diverse-role-models. Classical theoretical interpretation, not a claim of experimentally proven parenting effects. Concrete family examples and parent-facing implications are adaptations. No universal age deadline or diagnosis is implied.",
+      "practical_takeaway": "",
+      "topic": "成功可以有多种样子",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "38943001",
+        "photographer": "Magda Ehlers",
+        "url": "https://www.pexels.com/photo/38943001/",
+        "perceptual_hash": "1f1f172727393b8f",
+        "width": 1440,
+        "height": 960
+      },
+      "content_id": "ep-ch03-14",
+      "concept_id": "identity-diverse-role-models"
     }
   ]
 }

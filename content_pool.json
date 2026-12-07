@@ -6657,7 +6657,7 @@
     {
       "id": "ep-ch03-14",
       "concept_id": "identity-diverse-role-models",
-      "status": "ready",
+      "status": "published",
       "topic": "成功可以有多种样子",
       "quote": {
         "zh-Hans": "心理学中的身份认同理论强调，不同类型的榜样能为孩子认识自己提供参照。看到不同能力、职业和生活选择都可能有价值，孩子思考“我想成为谁”时，也会有更丰富的可能。",
@@ -6689,7 +6689,9 @@
         "publication_approved": true,
         "reviewed_at": "2026-11-23",
         "approval": "User approved revised Chinese and photographs; translations editor reviewed"
-      }
+      },
+      "published_date": "2026-12-07",
+      "published_at": "2026-12-07T01:38:49Z"
     },
     {
       "id": "ep-ch03-15",
