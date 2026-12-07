@@ -6951,6 +6951,604 @@
         "reviewed_at": "2026-11-23",
         "approval": "User approved revised Chinese and photographs; translations editor reviewed"
       }
+    },
+    {
+      "id": "ep-ch04-01",
+      "concept_id": "learning-preference-not-fixed-style",
+      "status": "ready",
+      "topic": "喜欢看图，不等于只能看图学",
+      "quote": {
+        "zh-Hans": "孩子喜欢看图，不代表他属于固定的“视觉型学习者”。研究综述并未找到充分证据，证明按这类标签安排教学会学得更好。家长可以尊重偏好，但不必因此放弃讲解、阅读或动手尝试。",
+        "en": "Enjoying pictures does not make a child a fixed 'visual learner.' Research reviews have not found sufficient evidence that matching instruction to such labels improves learning. Parents can respect preferences without ruling out explanations, reading, or hands-on activities.",
+        "ja": "絵を見るのが好きでも、固定的な「視覚型学習者」とは限りません。そのような分類に合わせて教えると学習が向上するという十分な根拠は、研究レビューでは見つかっていません。好みを尊重しながら、説明を聞く、読む、実際に試す機会も残せます。"
+      },
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "67",
+        "pdf_pages": "67",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书反对按固定学习风格限制学习；Pashler等2008综述核对匹配假说证据不足。家庭应用是尊重偏好但不限制方式。",
+      "practical_takeaway": "",
+      "review": {
+        "source_checked": true,
+        "standalone": true,
+        "semantic_dedup_checked": true,
+        "translations_checked": true,
+        "publication_approved": true,
+        "reviewed_at": "2026-12-07",
+        "note": "User approved all 15 Chinese entries and photos; English and Japanese translations reviewed for meaning and limits."
+      },
+      "photo_candidate": "8028862",
+      "supporting_sources": [
+        {
+          "title": "Pashler et al. (2008), Learning Styles: Concepts and Evidence",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26162104/",
+          "scope": "Review abstract checked; evidence insufficient for matching teaching to fixed learning-style labels."
+        }
+      ]
+    },
+    {
+      "id": "ep-ch04-02",
+      "concept_id": "response-speed-versus-accuracy",
+      "status": "ready",
+      "topic": "答得快，不是唯一的好表现",
+      "quote": {
+        "zh-Hans": "孩子回答慢，可能是在比较几种答案；回答快，也可能还没检查。做需要推理的题时，家长可以问问“你是怎么想的”，再看答案是否准确。反应速度和思考质量，是两件需要分开看的事。",
+        "en": "A child who answers slowly may be comparing possible answers; one who answers quickly may not have checked. For reasoning tasks, parents can ask, 'How did you work that out?' and consider accuracy as well. Response speed and quality of thinking need to be considered separately.",
+        "ja": "答えが遅い子は、いくつかの答えを比べているのかもしれません。速い子は、まだ確かめていないのかもしれません。推論が必要な問題では、「どう考えたの？」と聞き、答えの正確さも見てみます。反応の速さと思考の質は、分けて考える必要があります。"
+      },
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "67–68",
+        "pdf_pages": "67–68",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书讨论反应速度与准确性及任务差异；家庭提问为应用示例。不把慢等同深思，不给孩子固定认知类型。",
+      "practical_takeaway": "",
+      "review": {
+        "source_checked": true,
+        "standalone": true,
+        "semantic_dedup_checked": true,
+        "translations_checked": true,
+        "publication_approved": true,
+        "reviewed_at": "2026-12-07",
+        "note": "User approved all 15 Chinese entries and photos; English and Japanese translations reviewed for meaning and limits."
+      },
+      "photo_candidate": "11932595"
+    },
+    {
+      "id": "ep-ch04-03",
+      "concept_id": "enrichment-breadth-not-workload",
+      "status": "ready",
+      "topic": "学有余力，可以学得更丰富",
+      "quote": {
+        "zh-Hans": "孩子已经读懂一本书，下一步不一定是换更难的书。试试同等难度的不同题材，或自己编一个结尾，也是在拓展学习。教育中的“丰富化”强调增加新的体验与思考，而不只是多做几份相似练习。",
+        "en": "Once a child understands a book, the next step need not be a harder one. Exploring different genres at the same reading level or inventing an ending also broadens learning. Educational enrichment adds new experiences and thinking, rather than simply more similar exercises.",
+        "ja": "本を理解できたら、次は必ず難しい本に進む必要はありません。同じ難しさで違う題材を読んだり、結末を自分で考えたりすることも学びを広げます。教育でいう「拡充」は、似た練習を増やすだけでなく、新しい経験や考える機会を加えることです。"
+      },
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "71–72",
+        "pdf_pages": "71–72",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书区分丰富化与加速，举同阅读水平扩展体裁及创作为例。编结尾为家庭延伸；不是已验证干预效果。",
+      "practical_takeaway": "",
+      "review": {
+        "source_checked": true,
+        "standalone": true,
+        "semantic_dedup_checked": true,
+        "translations_checked": true,
+        "publication_approved": true,
+        "reviewed_at": "2026-12-07",
+        "note": "User approved all 15 Chinese entries and photos; English and Japanese translations reviewed for meaning and limits."
+      },
+      "photo_candidate": "30002766"
+    },
+    {
+      "id": "ep-ch04-04",
+      "concept_id": "gender-average-not-individual-forecast",
+      "status": "ready",
+      "topic": "别用性别替孩子选兴趣",
+      "quote": {
+        "zh-Hans": "即使某项能力存在男女平均差异，也不能据此判断一个孩子擅长什么。喜欢机械的女孩、喜欢讲故事的男孩，都不需要符合某种性别模板。选活动时，看孩子实际的兴趣和表现，比照着“男孩应该”“女孩应该”更合适。",
+        "en": "Even when boys and girls differ on average in a skill, that does not tell us what an individual child is good at. A girl who enjoys machines or a boy who enjoys storytelling need not fit a gender stereotype. Choose activities by the child's actual interests and abilities rather than what boys or girls 'should' do.",
+        "ja": "ある能力に男女の平均的な差があっても、一人の子の得意なことは判断できません。機械が好きな女の子も、物語を語るのが好きな男の子も、性別の型に合わせる必要はありません。活動は「男の子だから」「女の子だから」ではなく、本人の興味や実際の様子から選べます。"
+      },
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "66、72–75",
+        "pdf_pages": "66、72–75",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书群体差异不覆盖个体，性别角色含社会期待；例子为家庭延伸。不复述旧版具体性别差异幅度。",
+      "practical_takeaway": "",
+      "review": {
+        "source_checked": true,
+        "standalone": true,
+        "semantic_dedup_checked": true,
+        "translations_checked": true,
+        "publication_approved": true,
+        "reviewed_at": "2026-12-07",
+        "note": "User approved all 15 Chinese entries and photos; English and Japanese translations reviewed for meaning and limits."
+      },
+      "photo_candidate": "28985750"
+    },
+    {
+      "id": "ep-ch04-05",
+      "concept_id": "feedback-attention-gender-expectations",
+      "status": "ready",
+      "topic": "夸奖里，也藏着大人的期待",
+      "quote": {
+        "zh-Hans": "同样完成一件事，如果女孩总被夸“乖”，男孩总被夸“有本事”，孩子听到的评价重点就不同。家长可以留意：自己有没有同样看见女孩的能力、男孩的体贴，而不是只表扬符合性别期待的表现。",
+        "en": "If girls are always praised for being 'good' and boys for being 'capable' after the same achievement, they hear different priorities. Parents can notice whether they also recognize girls' competence and boys' consideration, rather than praising only behavior that matches gender expectations.",
+        "ja": "同じことを成し遂げても、女の子にはいつも「いい子」、男の子には「よくできる」と言うなら、評価される点が異なります。性別への期待に合う行動だけでなく、女の子の能力や男の子の思いやりにも同じように目を向けているか、振り返れます。"
+      },
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "74–75",
+        "pdf_pages": "74–75",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书讨论课堂反馈按性别分配的历史研究；正文使用假设情境，未断言所有家长如此。家庭延伸是检查评价关注点，区别于历史努力/聪明表扬。",
+      "practical_takeaway": "",
+      "review": {
+        "source_checked": true,
+        "standalone": true,
+        "semantic_dedup_checked": true,
+        "translations_checked": true,
+        "publication_approved": true,
+        "reviewed_at": "2026-12-07",
+        "note": "User approved all 15 Chinese entries and photos; English and Japanese translations reviewed for meaning and limits."
+      },
+      "photo_candidate": "34095239"
+    },
+    {
+      "id": "ep-ch04-06",
+      "concept_id": "quiet-children-attention-allocation",
+      "status": "ready",
+      "topic": "安静的孩子，也需要被留意",
+      "quote": {
+        "zh-Hans": "在一群孩子里，常提问、常打断的人更容易得到回应，安静的孩子则可能被忽略。安静只能说明他没有主动发声，不能说明他没有困难。家长了解在校情况时，也可以问问老师：他遇到不会的事情，会怎样求助？",
+        "en": "In a group, children who ask questions or interrupt often receive more responses, while quiet children may be overlooked. Being quiet means a child has not spoken up, not that they have no difficulties. Parents can ask the teacher how the child seeks help when something is hard.",
+        "ja": "集団では、よく質問したり話に入ったりする子に応答が集まり、静かな子が見過ごされることがあります。自分から話さないからといって、困っていないとは限りません。学校での様子を聞くときは、「わからないことがあると、どうやって助けを求めますか」と先生に尋ねられます。"
+      },
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "74",
+        "pdf_pages": "74",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书讨论互动机会分配及主动发言影响注意。家庭与安静孩子情境是延伸，不是诊断，也不把安静等同有困难。",
+      "practical_takeaway": "",
+      "review": {
+        "source_checked": true,
+        "standalone": true,
+        "semantic_dedup_checked": true,
+        "translations_checked": true,
+        "publication_approved": true,
+        "reviewed_at": "2026-12-07",
+        "note": "User approved all 15 Chinese entries and photos; English and Japanese translations reviewed for meaning and limits."
+      },
+      "photo_candidate": "34431334"
+    },
+    {
+      "id": "ep-ch04-07",
+      "concept_id": "bilingual-domain-specific-proficiency",
+      "status": "ready",
+      "topic": "两种语言，不必样样一样熟",
+      "quote": {
+        "zh-Hans": "双语孩子可能用中文讲家里的事更顺，用英语讲学校的事更顺。语言能力与使用场景、接触和练习有关，两种语言不必在每个话题上都一样熟。只用一种语言、一个话题来考他，容易低估他已经会的东西。",
+        "en": "A bilingual child may talk more easily about home in Chinese and school in English. Language skills reflect contexts of use, exposure, and practice; the two languages need not be equally fluent on every topic. Testing only one language and topic can underestimate what the child knows.",
+        "ja": "中国語では家庭のことを、英語では学校のことを話しやすい子もいます。言語能力は、使う場面や触れる量、練習に関わります。すべての話題で二つの言語が同じように得意である必要はありません。一つの言語と話題だけで確かめると、できることを過小評価する場合があります。"
+      },
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "76",
+        "pdf_pages": "76",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书描述双语熟练度及使用场景差异；ASHA当前指南支持按情境和话题发展。家庭考查例子为延伸，区别于第1章一般语言理解与知识表现。",
+      "practical_takeaway": "",
+      "review": {
+        "source_checked": true,
+        "standalone": true,
+        "semantic_dedup_checked": true,
+        "translations_checked": true,
+        "publication_approved": true,
+        "reviewed_at": "2026-12-07",
+        "note": "User approved all 15 Chinese entries and photos; English and Japanese translations reviewed for meaning and limits."
+      },
+      "photo_candidate": "34742289",
+      "supporting_sources": [
+        {
+          "title": "ASHA/CHSA, Learning More Than One Language (reviewed 2026-05-01)",
+          "url": "https://helpingyoucommunicate.org/article/learning-more-than-one-language",
+          "scope": "Current professional guidance on exposure, use contexts, practice and caregivers comfortable language."
+        }
+      ]
+    },
+    {
+      "id": "ep-ch04-08",
+      "concept_id": "oral-fluency-versus-literacy",
+      "status": "ready",
+      "topic": "会聊天，不等于会读写",
+      "quote": {
+        "zh-Hans": "孩子能用一种语言顺畅聊天，并不意味着已经能读懂这种语言的文章、写清楚自己的想法。听说与读写是不同的能力。判断外语学得怎样，需要分别看，不能只凭几句流利的对话。",
+        "en": "Speaking a language fluently in conversation does not necessarily mean a child can understand articles or express ideas clearly in writing. Listening and speaking differ from reading and writing. Assess foreign-language learning across these skills, not just a few fluent exchanges.",
+        "ja": "ある言語で流暢に会話できても、その言語の文章を理解したり、自分の考えを明確に書いたりできるとは限りません。聞く・話す力と、読む・書く力は異なります。外国語の習得は、数回の流暢なやり取りだけでなく、それぞれの力を見て判断します。"
+      },
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "76",
+        "pdf_pages": "76",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书指出口语满意而读写困难的双语情况。家庭外语判断为延伸；不引入未核验的学术语言习得年限。",
+      "practical_takeaway": "",
+      "review": {
+        "source_checked": true,
+        "standalone": true,
+        "semantic_dedup_checked": true,
+        "translations_checked": true,
+        "publication_approved": true,
+        "reviewed_at": "2026-12-07",
+        "note": "User approved all 15 Chinese entries and photos; English and Japanese translations reviewed for meaning and limits."
+      },
+      "photo_candidate": "31716791"
+    },
+    {
+      "id": "ep-ch04-09",
+      "concept_id": "heritage-language-maintenance",
+      "status": "ready",
+      "topic": "母语也需要继续使用",
+      "quote": {
+        "zh-Hans": "孩子开始更多地使用第二语言后，原来熟悉的母语也可能逐渐生疏。母语并不会因为小时候学过，就自动保持。继续用它聊生活、读书、和家人交流，是给孩子保留实际使用的机会。",
+        "en": "As a child uses a second language more, a once-familiar home language may become less fluent. Learning it early does not ensure it will be maintained automatically. Talking about daily life, reading, and communicating with family in that language preserve opportunities to use it.",
+        "ja": "第二言語を使うことが増えると、慣れ親しんだ母語が以前ほど使えなくなる場合もあります。幼いころに覚えた言語も、自動的に保たれるわけではありません。その言語で日常を話し、本を読み、家族と交流することが、使う機会を保ちます。"
+      },
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "77",
+        "pdf_pages": "77",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书语言流失及家庭交流；实践活动为家庭延伸。ASHA指南核对使用和练习的必要性；不复述旧版母语流失必然妨碍二语速度的强因果。",
+      "practical_takeaway": "",
+      "review": {
+        "source_checked": true,
+        "standalone": true,
+        "semantic_dedup_checked": true,
+        "translations_checked": true,
+        "publication_approved": true,
+        "reviewed_at": "2026-12-07",
+        "note": "User approved all 15 Chinese entries and photos; English and Japanese translations reviewed for meaning and limits."
+      },
+      "photo_candidate": "32006757",
+      "supporting_sources": [
+        {
+          "title": "ASHA/CHSA, Learning More Than One Language (reviewed 2026-05-01)",
+          "url": "https://helpingyoucommunicate.org/article/learning-more-than-one-language",
+          "scope": "Current professional guidance on exposure, use contexts, practice and caregivers comfortable language."
+        }
+      ]
+    },
+    {
+      "id": "ep-ch04-10",
+      "concept_id": "parent-comfortable-language-quality",
+      "status": "ready",
+      "topic": "陪孩子说话，用你表达得好的语言",
+      "quote": {
+        "zh-Hans": "想帮孩子学外语，家长不必把所有亲子交流都换成自己不熟练的语言。用自己表达得自然、丰富的语言，讲清一件事、聊透一个想法，同样有价值；外语的接触和练习，可以另外安排。",
+        "en": "Helping a child learn a foreign language does not require switching all family conversations to a language the parent speaks less comfortably. Explaining events and exploring ideas in a language the parent uses naturally and richly also has value. Foreign-language exposure and practice can be arranged separately.",
+        "ja": "外国語を学ばせたいからといって、親子の会話をすべて親の不得意な言語に変える必要はありません。自然で豊かに話せる言語で、出来事を説明し、考えを深めることにも価値があります。外国語に触れて練習する機会は、別に設けられます。"
+      },
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "76–77",
+        "pdf_pages": "76–77",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书双语保留和家庭沟通为主题；ASHA当前指南直接建议用家长最舒适语言。另行安排外语机会是家庭应用，不主张母语独自替代外语输入。",
+      "practical_takeaway": "",
+      "review": {
+        "source_checked": true,
+        "standalone": true,
+        "semantic_dedup_checked": true,
+        "translations_checked": true,
+        "publication_approved": true,
+        "reviewed_at": "2026-12-07",
+        "note": "User approved all 15 Chinese entries and photos; English and Japanese translations reviewed for meaning and limits."
+      },
+      "photo_candidate": "36016386",
+      "supporting_sources": [
+        {
+          "title": "ASHA/CHSA, Learning More Than One Language (reviewed 2026-05-01)",
+          "url": "https://helpingyoucommunicate.org/article/learning-more-than-one-language",
+          "scope": "Current professional guidance on exposure, use contexts, practice and caregivers comfortable language."
+        }
+      ]
+    },
+    {
+      "id": "ep-ch04-11",
+      "concept_id": "eye-contact-cultural-interpretation",
+      "status": "ready",
+      "topic": "没看着你，不一定是不尊重",
+      "quote": {
+        "zh-Hans": "有些家庭要求孩子看着大人说话，有些家庭却把避开直视当作尊重。眼神的含义也受交往习惯影响。孩子没有看着你时，不能只凭这一点判断他没听、心虚或没礼貌。",
+        "en": "Some families expect children to look at adults when speaking; others regard avoiding a direct gaze as respectful. Eye contact also reflects social conventions. A child not looking at you is not, on that evidence alone, inattentive, guilty, or rude.",
+        "ja": "大人の目を見て話すことを求める家庭もあれば、直視を避けることを敬意と捉える家庭もあります。視線の意味は、交わり方の習慣にも左右されます。目を合わせないことだけで、聞いていない、後ろめたい、失礼だとは判断できません。"
+      },
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "77–78",
+        "pdf_pages": "77–78",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书文化眼神规范差异；不把特定族群固定归类。家庭解释是应用，不排除其他原因。",
+      "practical_takeaway": "",
+      "review": {
+        "source_checked": true,
+        "standalone": true,
+        "semantic_dedup_checked": true,
+        "translations_checked": true,
+        "publication_approved": true,
+        "reviewed_at": "2026-12-07",
+        "note": "User approved all 15 Chinese entries and photos; English and Japanese translations reviewed for meaning and limits."
+      },
+      "photo_candidate": "38854051"
+    },
+    {
+      "id": "ep-ch04-12",
+      "concept_id": "conversation-pause-conventions",
+      "status": "ready",
+      "topic": "接话的快慢，也有不同习惯",
+      "quote": {
+        "zh-Hans": "有的家庭说话接得快，有的习惯等对方停一会儿再开口。孩子把熟悉的节奏带到别处，可能被误会成抢话或不愿回答。教他适应新的交谈规则，比直接认定他没礼貌更准确。",
+        "en": "Some families respond quickly in conversation; others pause after a speaker finishes. When children bring familiar rhythms to a different setting, they may be mistaken for interrupting or being unwilling to answer. Helping them learn the new conversational rules is more accurate than simply labeling them rude.",
+        "ja": "すぐに言葉を返す家庭もあれば、相手が話し終えて少し待ってから話す家庭もあります。慣れたリズムを別の場に持ち込むと、割り込む子や答えたがらない子と誤解されることがあります。無礼だと決めつけるより、その場の会話のルールを教えるほうが適切です。"
+      },
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "78",
+        "pdf_pages": "78",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书文化等待时间差异；家庭为交往规范例子。不重复历史等待支持认知切换，而聚焦沟通惯例误判。",
+      "practical_takeaway": "",
+      "review": {
+        "source_checked": true,
+        "standalone": true,
+        "semantic_dedup_checked": true,
+        "translations_checked": true,
+        "publication_approved": true,
+        "reviewed_at": "2026-12-07",
+        "note": "User approved all 15 Chinese entries and photos; English and Japanese translations reviewed for meaning and limits."
+      },
+      "photo_candidate": "39931628"
+    },
+    {
+      "id": "ep-ch04-13",
+      "concept_id": "test-question-purpose-transparency",
+      "status": "ready",
+      "topic": "大人明知答案，为什么还要问",
+      "quote": {
+        "zh-Hans": "大人明明知道答案，却反复问“这是什么”，孩子未必明白你是在检查他会不会。有些孩子更习惯用提问来获取新信息。想了解他学会了什么，可以先说清：“我想听听你怎么解释。”",
+        "en": "When adults repeatedly ask 'What is this?' despite knowing the answer, children may not realize their knowledge is being checked. Some are more used to questions that seek new information. To find out what a child has learned, explain: 'I'd like to hear how you explain it.'",
+        "ja": "答えを知っている大人が何度も「これは何？」と聞いても、子どもは知識を確かめられていると気づかないかもしれません。質問は知らないことを尋ねるためのもの、と慣れている子もいます。学んだことを知りたいなら、「あなたの説明を聞いてみたい」と先に伝えられます。"
+      },
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "78",
+        "pdf_pages": "78",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书区分获取信息提问和已知答案测验提问，不把跨文化倾向当普遍事实。解释提问目的为家庭延伸。",
+      "practical_takeaway": "",
+      "review": {
+        "source_checked": true,
+        "standalone": true,
+        "semantic_dedup_checked": true,
+        "translations_checked": true,
+        "publication_approved": true,
+        "reviewed_at": "2026-12-07",
+        "note": "User approved all 15 Chinese entries and photos; English and Japanese translations reviewed for meaning and limits."
+      },
+      "photo_candidate": "41005683"
+    },
+    {
+      "id": "ep-ch04-14",
+      "concept_id": "public-recognition-preferences",
+      "status": "ready",
+      "topic": "表扬，也要看孩子愿不愿被围观",
+      "quote": {
+        "zh-Hans": "有些孩子喜欢当众分享成绩，有些更愿意私下得到肯定。不愿在亲友面前展示，并不能说明孩子没有自信，也可能是他不习惯成为众人焦点。表扬之前，可以先了解他是否喜欢这种方式。",
+        "en": "Some children enjoy sharing achievements publicly; others prefer private recognition. Reluctance to perform for relatives or friends does not establish a lack of confidence; a child may simply dislike being the center of attention. Before praising publicly, find out whether the child welcomes it.",
+        "ja": "成果を人前で披露したい子も、個別に認めてほしい子もいます。親戚や友人の前で披露したがらないからといって、自信がないとは限りません。注目の的になることに慣れていない場合もあります。ほめるときは、その方法を本人が好むかも考えられます。"
+      },
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "79",
+        "pdf_pages": "79",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书讨论文化中不突出个人、公开评价引发不适。亲友展示与表扬方式为应用；不把所有不展示归因文化。",
+      "practical_takeaway": "",
+      "review": {
+        "source_checked": true,
+        "standalone": true,
+        "semantic_dedup_checked": true,
+        "translations_checked": true,
+        "publication_approved": true,
+        "reviewed_at": "2026-12-07",
+        "note": "User approved all 15 Chinese entries and photos; English and Japanese translations reviewed for meaning and limits."
+      },
+      "photo_candidate": "30322590"
+    },
+    {
+      "id": "ep-ch04-15",
+      "concept_id": "competition-versus-cooperative-motivation",
+      "status": "ready",
+      "topic": "不爱比赛，不等于没有动力",
+      "quote": {
+        "zh-Hans": "有些孩子愿意和伙伴一起完成任务，却不喜欢“看谁先做完”。竞争可能让他担心输赢，或不知还能不能帮助别人。孩子不愿参加比赛时，可以先了解他排斥的是任务本身，还是这种比赛方式。",
+        "en": "Some children willingly work with peers but dislike 'Let's see who finishes first.' Competition may make them worry about winning or wonder whether helping others is still allowed. When a child avoids a contest, first consider whether they dislike the task itself or the competitive format.",
+        "ja": "仲間と一緒に課題をするのは好きでも、「誰が先に終わるかな」は苦手な子もいます。競争になると勝敗が気になったり、助け合ってよいのかわからなくなったりします。参加したがらないときは、課題そのものが嫌なのか、競争という方法が嫌なのかを確かめられます。"
+      },
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "79",
+        "pdf_pages": "79",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书合作偏好及竞争对关系优先者的压力；家庭辨别任务与形式为延伸。区别于历史合作社交收益，不宣称合作总优于竞争。",
+      "practical_takeaway": "",
+      "review": {
+        "source_checked": true,
+        "standalone": true,
+        "semantic_dedup_checked": true,
+        "translations_checked": true,
+        "publication_approved": true,
+        "reviewed_at": "2026-12-07",
+        "note": "User approved all 15 Chinese entries and photos; English and Japanese translations reviewed for meaning and limits."
+      },
+      "photo_candidate": "30737776"
     }
   ]
 }
