@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T02:49:48Z",
+  "updated_at": "2026-12-07T01:38:12Z",
   "today_id": "2026-12-06",
   "quotes": [
     {
@@ -3759,6 +3759,53 @@
       },
       "content_id": "ep-ch03-08",
       "concept_id": "autonomy-before-self-care-proficiency"
+    },
+    {
+      "id": "2026-12-02",
+      "date": "2026-12-02",
+      "quote": {
+        "zh-Hans": "孩子喜欢画画，家长却认为学理科才有前途，他可能因此犹豫：该按自己的兴趣走，还是满足家人的期待？埃里克森的身份认同理论关注的，就包括孩子怎样在自身特点、个人愿望和他人期待之间认识自己。",
+        "en": "A child who loves drawing may hesitate when parents see science as the only promising path: follow personal interests or meet family expectations? Erikson's theory of identity considers how young people understand themselves amid their qualities, wishes, and others' expectations.",
+        "ja": "絵が好きでも、親が理系こそ将来性があると考えていれば、自分の興味と家族の期待の間で迷うかもしれません。エリクソンのアイデンティティ理論は、自分の特徴、願い、他者の期待の間で、どう自分を理解するかも扱います。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-02.jpg",
+      "image_filename": "2026-12-02.jpg",
+      "image_path": "images/2026-12-02.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "3. Student development",
+        "pages": "53",
+        "pdf_pages": "53",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; application extensions identified in source_summary; not a direct quotation."
+      },
+      "source_summary": "Textbook account of identity-self-and-expectations. Classical theoretical interpretation, not a claim of experimentally proven parenting effects. Concrete family examples and parent-facing implications are adaptations. No universal age deadline or diagnosis is implied.",
+      "practical_takeaway": "",
+      "topic": "自我认识里有三种声音",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "18205246",
+        "photographer": "@akb.ph",
+        "url": "https://www.pexels.com/photo/18205246/",
+        "perceptual_hash": null,
+        "width": 1440,
+        "height": 1800
+      },
+      "content_id": "ep-ch03-13",
+      "concept_id": "identity-self-and-expectations"
     },
     {
       "id": "2026-12-03",

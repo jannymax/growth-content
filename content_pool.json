@@ -6618,7 +6618,7 @@
     {
       "id": "ep-ch03-13",
       "concept_id": "identity-self-and-expectations",
-      "status": "ready",
+      "status": "published",
       "topic": "自我认识里有三种声音",
       "quote": {
         "zh-Hans": "孩子喜欢画画，家长却认为学理科才有前途，他可能因此犹豫：该按自己的兴趣走，还是满足家人的期待？埃里克森的身份认同理论关注的，就包括孩子怎样在自身特点、个人愿望和他人期待之间认识自己。",
@@ -6650,7 +6650,9 @@
         "publication_approved": true,
         "reviewed_at": "2026-11-23",
         "approval": "User approved revised Chinese and photographs; translations editor reviewed"
-      }
+      },
+      "published_date": "2026-12-02",
+      "published_at": "2026-12-07T01:38:12Z"
     },
     {
       "id": "ep-ch03-14",
