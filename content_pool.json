@@ -6696,7 +6696,7 @@
     {
       "id": "ep-ch03-15",
       "concept_id": "moral-knowledge-versus-action",
-      "status": "ready",
+      "status": "published",
       "topic": "知道对错，与实际做到不同",
       "quote": {
         "zh-Hans": "孩子知道不能打人，却可能在争抢玩具时动手。心理学区分道德认识和道德行为：知道什么是对的，不等于实际行动一定符合这个判断。因此，会背规则，还不能说明孩子已经能在冲突中遵守规则。",
@@ -6728,7 +6728,9 @@
         "publication_approved": true,
         "reviewed_at": "2026-11-23",
         "approval": "User approved revised Chinese and photographs; translations editor reviewed"
-      }
+      },
+      "published_date": "2026-12-08",
+      "published_at": "2026-12-08T07:18:27Z"
     },
     {
       "id": "ep-ch03-16",

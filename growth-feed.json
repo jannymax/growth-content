@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T01:38:49Z",
-  "today_id": "2026-12-07",
+  "updated_at": "2026-12-08T07:18:27Z",
+  "today_id": "2026-12-08",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -4041,6 +4041,53 @@
       },
       "content_id": "ep-ch03-14",
       "concept_id": "identity-diverse-role-models"
+    },
+    {
+      "id": "2026-12-08",
+      "date": "2026-12-08",
+      "quote": {
+        "zh-Hans": "孩子知道不能打人，却可能在争抢玩具时动手。心理学区分道德认识和道德行为：知道什么是对的，不等于实际行动一定符合这个判断。因此，会背规则，还不能说明孩子已经能在冲突中遵守规则。",
+        "en": "A child may know hitting is wrong yet hit during an argument over a toy. Psychology distinguishes moral understanding from moral action: knowing what is right does not ensure acting accordingly. Reciting a rule does not establish that a child can follow it during conflict.",
+        "ja": "たたいてはいけないと知っていても、おもちゃの取り合いで手が出ることはあります。心理学では道徳的な理解と行動を区別します。正しさを知っていても、その通りに行動できるとは限りません。ルールを言えても、争いの中で守れるとは限らないのです。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-08.jpg",
+      "image_filename": "2026-12-08.jpg",
+      "image_path": "images/2026-12-08.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "3. Student development",
+        "pages": "56",
+        "pdf_pages": "56",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; application extensions identified in source_summary; not a direct quotation."
+      },
+      "source_summary": "Textbook account of moral-knowledge-versus-action. Classical theoretical interpretation, not a claim of experimentally proven parenting effects. Concrete family examples and parent-facing implications are adaptations. No universal age deadline or diagnosis is implied.",
+      "practical_takeaway": "",
+      "topic": "知道对错，与实际做到不同",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "9375164",
+        "photographer": "Dmitrii Inkov",
+        "url": "https://www.pexels.com/photo/9375164/",
+        "perceptual_hash": "070fdb1f87810307",
+        "width": 1440,
+        "height": 2160
+      },
+      "content_id": "ep-ch03-15",
+      "concept_id": "moral-knowledge-versus-action"
     }
   ]
 }
