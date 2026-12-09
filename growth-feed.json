@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T07:18:27Z",
-  "today_id": "2026-12-08",
+  "updated_at": "2026-12-09T06:13:43Z",
+  "today_id": "2026-12-09",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -4088,6 +4088,53 @@
       },
       "content_id": "ep-ch03-15",
       "concept_id": "moral-knowledge-versus-action"
+    },
+    {
+      "id": "2026-12-09",
+      "date": "2026-12-09",
+      "quote": {
+        "zh-Hans": "两个孩子学同一件事，一个已经会了，另一个还需要示范。多帮助后者，并不一定是不公平。心理学对公平与关怀的讨论提醒我们：既要考虑每个人的机会，也要考虑他们实际需要多少帮助。",
+        "en": "When two children learn the same task, one may already know how while the other needs a demonstration. Giving the latter more help is not necessarily unfair. Discussions of justice and care consider both each person's opportunities and how much help they actually need.",
+        "ja": "同じことを学ぶ二人でも、一人はすでにでき、もう一人は実演が必要かもしれません。後者を多く手伝うことが、必ずしも不公平とは限りません。公正とケアの議論では、各自の機会と、実際に必要な援助の両方を考えます。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-09.jpg",
+      "image_filename": "2026-12-09.jpg",
+      "image_path": "images/2026-12-09.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "3. Student development",
+        "pages": "56",
+        "pdf_pages": "56",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; application extensions identified in source_summary; not a direct quotation."
+      },
+      "source_summary": "Textbook account of justice-equality-versus-need. Classical theoretical interpretation, not a claim of experimentally proven parenting effects. Concrete family examples and parent-facing implications are adaptations. No universal age deadline or diagnosis is implied.",
+      "practical_takeaway": "",
+      "topic": "公平也包含不同需要",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "36334663",
+        "photographer": "Jacob Willoughby",
+        "url": "https://www.pexels.com/photo/36334663/",
+        "perceptual_hash": "0707062f2f0f030d",
+        "width": 1440,
+        "height": 960
+      },
+      "content_id": "ep-ch03-16",
+      "concept_id": "justice-equality-versus-need"
     }
   ]
 }

@@ -6735,7 +6735,7 @@
     {
       "id": "ep-ch03-16",
       "concept_id": "justice-equality-versus-need",
-      "status": "ready",
+      "status": "published",
       "topic": "公平也包含不同需要",
       "quote": {
         "zh-Hans": "两个孩子学同一件事，一个已经会了，另一个还需要示范。多帮助后者，并不一定是不公平。心理学对公平与关怀的讨论提醒我们：既要考虑每个人的机会，也要考虑他们实际需要多少帮助。",
@@ -6767,7 +6767,9 @@
         "publication_approved": true,
         "reviewed_at": "2026-11-23",
         "approval": "User approved revised Chinese and photographs; translations editor reviewed"
-      }
+      },
+      "published_date": "2026-12-09",
+      "published_at": "2026-12-09T06:13:43Z"
     },
     {
       "id": "ep-ch03-17",
