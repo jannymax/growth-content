@@ -6774,7 +6774,7 @@
     {
       "id": "ep-ch03-17",
       "concept_id": "moral-reasoning-behind-compliance",
-      "status": "ready",
+      "status": "published",
       "topic": "守规矩的理由值得听",
       "quote": {
         "zh-Hans": "孩子不拿别人的东西，可能是怕受罚，也可能是认为应该尊重物品的主人。家长除了看他有没有遵守规则，也可以听听他的理由。科尔伯格的道德发展理论关注的，正是这些理由的不同。",
@@ -6806,7 +6806,9 @@
         "publication_approved": true,
         "reviewed_at": "2026-11-23",
         "approval": "User approved revised Chinese and photographs; translations editor reviewed"
-      }
+      },
+      "published_date": "2026-12-10",
+      "published_at": "2026-12-10T10:01:06Z"
     },
     {
       "id": "ep-ch03-18",

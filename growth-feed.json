@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T06:13:43Z",
-  "today_id": "2026-12-09",
+  "updated_at": "2026-12-10T10:01:06Z",
+  "today_id": "2026-12-10",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -4135,6 +4135,53 @@
       },
       "content_id": "ep-ch03-16",
       "concept_id": "justice-equality-versus-need"
+    },
+    {
+      "id": "2026-12-10",
+      "date": "2026-12-10",
+      "quote": {
+        "zh-Hans": "孩子不拿别人的东西，可能是怕受罚，也可能是认为应该尊重物品的主人。家长除了看他有没有遵守规则，也可以听听他的理由。科尔伯格的道德发展理论关注的，正是这些理由的不同。",
+        "en": "A child may leave others' belongings alone out of fear of punishment or respect for the owner. Parents can listen to the child's reasons as well as observe compliance. Kohlberg's theory of moral development focuses on such differences in reasoning.",
+        "ja": "他人の物を取らない理由は、罰が怖いからかもしれませんし、持ち主を尊重したいからかもしれません。親はルールを守ったかだけでなく、その理由にも耳を傾けられます。コールバーグの道徳発達理論は、こうした理由の違いに注目します。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-10.jpg",
+      "image_filename": "2026-12-10.jpg",
+      "image_path": "images/2026-12-10.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "3. Student development",
+        "pages": "57",
+        "pdf_pages": "57",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; application extensions identified in source_summary; not a direct quotation."
+      },
+      "source_summary": "Textbook account of moral-reasoning-behind-compliance. Classical theoretical interpretation, not a claim of experimentally proven parenting effects. Concrete family examples and parent-facing implications are adaptations. No universal age deadline or diagnosis is implied.",
+      "practical_takeaway": "",
+      "topic": "守规矩的理由值得听",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "2582526",
+        "photographer": "Quang Nguyen Vinh",
+        "url": "https://www.pexels.com/photo/2582526/",
+        "perceptual_hash": "3f05440797384201",
+        "width": 1440,
+        "height": 960
+      },
+      "content_id": "ep-ch03-17",
+      "concept_id": "moral-reasoning-behind-compliance"
     }
   ]
 }
