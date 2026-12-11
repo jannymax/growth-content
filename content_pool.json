@@ -6813,7 +6813,7 @@
     {
       "id": "ep-ch03-18",
       "concept_id": "reciprocity-third-party-effects",
-      "status": "ready",
+      "status": "published",
       "topic": "双方愿意，还要看谁受影响",
       "quote": {
         "zh-Hans": "两个孩子都同意一项交换，并不表示安排一定合理。道德发展理论指出，仅看双方是否满意，可能忽略其他受影响的人；理解公平，还需要把视野放宽。",
@@ -6845,7 +6845,9 @@
         "publication_approved": true,
         "reviewed_at": "2026-11-23",
         "approval": "User approved revised Chinese and photographs; translations editor reviewed"
-      }
+      },
+      "published_date": "2026-12-11",
+      "published_at": "2026-12-11T11:12:14Z"
     },
     {
       "id": "ep-ch03-19",

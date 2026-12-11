@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T10:01:06Z",
-  "today_id": "2026-12-10",
+  "updated_at": "2026-12-11T11:12:14Z",
+  "today_id": "2026-12-11",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -4182,6 +4182,53 @@
       },
       "content_id": "ep-ch03-17",
       "concept_id": "moral-reasoning-behind-compliance"
+    },
+    {
+      "id": "2026-12-11",
+      "date": "2026-12-11",
+      "quote": {
+        "zh-Hans": "两个孩子都同意一项交换，并不表示安排一定合理。道德发展理论指出，仅看双方是否满意，可能忽略其他受影响的人；理解公平，还需要把视野放宽。",
+        "en": "Two children agreeing to an exchange does not necessarily make it reasonable. Moral development theory points out that considering only the participants' satisfaction can overlook others affected. Understanding fairness requires a wider view.",
+        "ja": "二人の子どもが交換に同意しても、その取り決めが必ず妥当とは限りません。道徳発達理論は、当事者の満足だけを見ると、ほかに影響を受ける人を見落とす可能性を指摘します。公平を考えるには、視野を広げることも必要です。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-11.jpg",
+      "image_filename": "2026-12-11.jpg",
+      "image_path": "images/2026-12-11.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "3. Student development",
+        "pages": "57–58",
+        "pdf_pages": "57–58",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; application extensions identified in source_summary; not a direct quotation."
+      },
+      "source_summary": "Textbook account of reciprocity-third-party-effects. Classical theoretical interpretation, not a claim of experimentally proven parenting effects. Concrete family examples and parent-facing implications are adaptations. No universal age deadline or diagnosis is implied.",
+      "practical_takeaway": "",
+      "topic": "双方愿意，还要看谁受影响",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "37129117",
+        "photographer": "wal_ 172619",
+        "url": "https://www.pexels.com/photo/37129117/",
+        "perceptual_hash": "973f6f6a397f7f0f",
+        "width": 1440,
+        "height": 956
+      },
+      "content_id": "ep-ch03-18",
+      "concept_id": "reciprocity-third-party-effects"
     }
   ]
 }
