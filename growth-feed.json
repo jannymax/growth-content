@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T11:12:14Z",
-  "today_id": "2026-12-11",
+  "updated_at": "2026-12-12T11:33:08Z",
+  "today_id": "2026-12-12",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -4229,6 +4229,53 @@
       },
       "content_id": "ep-ch03-18",
       "concept_id": "reciprocity-third-party-effects"
+    },
+    {
+      "id": "2026-12-12",
+      "date": "2026-12-12",
+      "quote": {
+        "zh-Hans": "“朋友们都这样做”，能解释孩子为什么跟随，却不能单独证明行为合理。科尔伯格的理论区分同伴认可与更广泛的道德判断，提醒我们继续看行为是否伤害了别人。",
+        "en": "'My friends all do it' can explain a child's choice without establishing that it is justified. Kohlberg's theory distinguishes peer approval from broader moral judgment, inviting consideration of whether the action harms others.",
+        "ja": "「友達もみんなしている」は行動の理由にはなっても、それだけで正当性は示せません。コールバーグの理論は、仲間からの承認と、より広い道徳的判断を区別し、誰かを傷つけていないかも考えます。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-12.jpg",
+      "image_filename": "2026-12-12.jpg",
+      "image_path": "images/2026-12-12.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "3. Student development",
+        "pages": "58",
+        "pdf_pages": "58",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; application extensions identified in source_summary; not a direct quotation."
+      },
+      "source_summary": "Textbook account of peer-approval-versus-moral-justification. Classical theoretical interpretation, not a claim of experimentally proven parenting effects. Concrete family examples and parent-facing implications are adaptations. No universal age deadline or diagnosis is implied.",
+      "practical_takeaway": "",
+      "topic": "大家赞成，不等于理由充分",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "9717526",
+        "photographer": "Zetong Li",
+        "url": "https://www.pexels.com/photo/9717526/",
+        "perceptual_hash": "3cf1c71818100106",
+        "width": 1440,
+        "height": 958
+      },
+      "content_id": "ep-ch03-19",
+      "concept_id": "peer-approval-versus-moral-justification"
     }
   ]
 }
