@@ -6891,7 +6891,7 @@
     {
       "id": "ep-ch03-20",
       "concept_id": "integrated-care-self-and-others",
-      "status": "ready",
+      "status": "published",
       "topic": "关心别人，也包括自己",
       "quote": {
         "zh-Hans": "孩子总让别人先选、从不表达自己的意见，看起来很懂事，却不一定照顾到了自己的需要。吉利根的关怀理论强调，关心应当包括自己和别人，而不是只有别人满意，才算做得对。",
@@ -6923,7 +6923,9 @@
         "publication_approved": true,
         "reviewed_at": "2026-11-23",
         "approval": "User approved revised Chinese and photographs; translations editor reviewed"
-      }
+      },
+      "published_date": "2026-12-13",
+      "published_at": "2026-12-13T09:18:33Z"
     },
     {
       "id": "ep-ch03-21",
