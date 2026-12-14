@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T09:18:33Z",
-  "today_id": "2026-12-13",
+  "updated_at": "2026-12-14T09:43:00Z",
+  "today_id": "2026-12-14",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -4323,6 +4323,53 @@
       },
       "content_id": "ep-ch03-20",
       "concept_id": "integrated-care-self-and-others"
+    },
+    {
+      "id": "2026-12-14",
+      "date": "2026-12-14",
+      "quote": {
+        "zh-Hans": "讨论一条规则时，两个人可能得出不同结论，却都认真考虑了相关人的权利。道德发展理论提醒我们：评价一个判断，要看理由和形成决定的过程，不能只看答案是否与自己一致。",
+        "en": "Two people discussing a rule may reach different conclusions while both taking the rights of those affected seriously. Moral development theory invites us to examine reasons and decision-making processes, not merely whether the conclusion matches our own.",
+        "ja": "あるルールについて結論が異なっても、双方が関係者の権利を真剣に考えている場合があります。道徳発達理論は、判断を評価するとき、自分と同じ結論かどうかだけでなく、理由や決め方を見るよう促します。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-14.jpg",
+      "image_filename": "2026-12-14.jpg",
+      "image_path": "images/2026-12-14.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "3. Student development",
+        "pages": "58",
+        "pdf_pages": "58",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; application extensions identified in source_summary; not a direct quotation."
+      },
+      "source_summary": "Textbook account of moral-process-versus-conclusion. Classical theoretical interpretation, not a claim of experimentally proven parenting effects. Concrete family examples and parent-facing implications are adaptations. No universal age deadline or diagnosis is implied.",
+      "practical_takeaway": "",
+      "topic": "不同意，也可能有认真思考",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "9725979",
+        "photographer": "Adrian Newell",
+        "url": "https://www.pexels.com/photo/9725979/",
+        "perceptual_hash": "1f3f3f1f0f1f1814",
+        "width": 1440,
+        "height": 961
+      },
+      "content_id": "ep-ch03-21",
+      "concept_id": "moral-process-versus-conclusion"
     }
   ]
 }

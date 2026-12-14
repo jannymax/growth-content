@@ -6930,7 +6930,7 @@
     {
       "id": "ep-ch03-21",
       "concept_id": "moral-process-versus-conclusion",
-      "status": "ready",
+      "status": "published",
       "topic": "不同意，也可能有认真思考",
       "quote": {
         "zh-Hans": "讨论一条规则时，两个人可能得出不同结论，却都认真考虑了相关人的权利。道德发展理论提醒我们：评价一个判断，要看理由和形成决定的过程，不能只看答案是否与自己一致。",
@@ -6962,7 +6962,9 @@
         "publication_approved": true,
         "reviewed_at": "2026-11-23",
         "approval": "User approved revised Chinese and photographs; translations editor reviewed"
-      }
+      },
+      "published_date": "2026-12-14",
+      "published_at": "2026-12-14T09:43:00Z"
     },
     {
       "id": "ep-ch04-01",
