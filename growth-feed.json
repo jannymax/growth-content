@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T09:43:00Z",
-  "today_id": "2026-12-14",
+  "updated_at": "2026-12-15T15:48:21Z",
+  "today_id": "2026-12-15",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -4370,6 +4370,53 @@
       },
       "content_id": "ep-ch03-21",
       "concept_id": "moral-process-versus-conclusion"
+    },
+    {
+      "id": "2026-12-15",
+      "date": "2026-12-15",
+      "quote": {
+        "zh-Hans": "孩子喜欢看图，不代表他属于固定的“视觉型学习者”。研究综述并未找到充分证据，证明按这类标签安排教学会学得更好。家长可以尊重偏好，但不必因此放弃讲解、阅读或动手尝试。",
+        "en": "Enjoying pictures does not make a child a fixed 'visual learner.' Research reviews have not found sufficient evidence that matching instruction to such labels improves learning. Parents can respect preferences without ruling out explanations, reading, or hands-on activities.",
+        "ja": "絵を見るのが好きでも、固定的な「視覚型学習者」とは限りません。そのような分類に合わせて教えると学習が向上するという十分な根拠は、研究レビューでは見つかっていません。好みを尊重しながら、説明を聞く、読む、実際に試す機会も残せます。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-15.jpg",
+      "image_filename": "2026-12-15.jpg",
+      "image_path": "images/2026-12-15.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "67",
+        "pdf_pages": "67",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书反对按固定学习风格限制学习；Pashler等2008综述核对匹配假说证据不足。家庭应用是尊重偏好但不限制方式。",
+      "practical_takeaway": "",
+      "topic": "喜欢看图，不等于只能看图学",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "8028862",
+        "photographer": "Yunus Tuğ",
+        "url": "https://www.pexels.com/photo/tree-on-a-field-8028862/",
+        "perceptual_hash": "0707071f2727070f",
+        "width": 1440,
+        "height": 2160
+      },
+      "content_id": "ep-ch04-01",
+      "concept_id": "learning-preference-not-fixed-style"
     }
   ]
 }

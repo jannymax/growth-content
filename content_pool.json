@@ -6969,7 +6969,7 @@
     {
       "id": "ep-ch04-01",
       "concept_id": "learning-preference-not-fixed-style",
-      "status": "ready",
+      "status": "published",
       "topic": "喜欢看图，不等于只能看图学",
       "quote": {
         "zh-Hans": "孩子喜欢看图，不代表他属于固定的“视觉型学习者”。研究综述并未找到充分证据，证明按这类标签安排教学会学得更好。家长可以尊重偏好，但不必因此放弃讲解、阅读或动手尝试。",
@@ -7009,7 +7009,9 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/26162104/",
           "scope": "Review abstract checked; evidence insufficient for matching teaching to fixed learning-style labels."
         }
-      ]
+      ],
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T15:48:21Z"
     },
     {
       "id": "ep-ch04-02",
