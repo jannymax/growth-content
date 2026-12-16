@@ -7016,7 +7016,7 @@
     {
       "id": "ep-ch04-02",
       "concept_id": "response-speed-versus-accuracy",
-      "status": "ready",
+      "status": "published",
       "topic": "答得快，不是唯一的好表现",
       "quote": {
         "zh-Hans": "孩子回答慢，可能是在比较几种答案；回答快，也可能还没检查。做需要推理的题时，家长可以问问“你是怎么想的”，再看答案是否准确。反应速度和思考质量，是两件需要分开看的事。",
@@ -7049,7 +7049,9 @@
         "reviewed_at": "2026-12-07",
         "note": "User approved all 15 Chinese entries and photos; English and Japanese translations reviewed for meaning and limits."
       },
-      "photo_candidate": "11932595"
+      "photo_candidate": "11932595",
+      "published_date": "2026-12-16",
+      "published_at": "2026-12-16T09:38:39Z"
     },
     {
       "id": "ep-ch04-03",

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T15:48:21Z",
-  "today_id": "2026-12-15",
+  "updated_at": "2026-12-16T09:38:39Z",
+  "today_id": "2026-12-16",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -4417,6 +4417,53 @@
       },
       "content_id": "ep-ch04-01",
       "concept_id": "learning-preference-not-fixed-style"
+    },
+    {
+      "id": "2026-12-16",
+      "date": "2026-12-16",
+      "quote": {
+        "zh-Hans": "孩子回答慢，可能是在比较几种答案；回答快，也可能还没检查。做需要推理的题时，家长可以问问“你是怎么想的”，再看答案是否准确。反应速度和思考质量，是两件需要分开看的事。",
+        "en": "A child who answers slowly may be comparing possible answers; one who answers quickly may not have checked. For reasoning tasks, parents can ask, 'How did you work that out?' and consider accuracy as well. Response speed and quality of thinking need to be considered separately.",
+        "ja": "答えが遅い子は、いくつかの答えを比べているのかもしれません。速い子は、まだ確かめていないのかもしれません。推論が必要な問題では、「どう考えたの？」と聞き、答えの正確さも見てみます。反応の速さと思考の質は、分けて考える必要があります。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-16.jpg",
+      "image_filename": "2026-12-16.jpg",
+      "image_path": "images/2026-12-16.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "67–68",
+        "pdf_pages": "67–68",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书讨论反应速度与准确性及任务差异；家庭提问为应用示例。不把慢等同深思，不给孩子固定认知类型。",
+      "practical_takeaway": "",
+      "topic": "答得快，不是唯一的好表现",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "11932595",
+        "photographer": "Tanhauser Vázquez R.",
+        "url": "https://www.pexels.com/photo/last-hours-of-light-11932595/",
+        "perceptual_hash": "47072f064f9b2725",
+        "width": 1440,
+        "height": 960
+      },
+      "content_id": "ep-ch04-02",
+      "concept_id": "response-speed-versus-accuracy"
     }
   ]
 }
