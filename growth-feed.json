@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T09:38:39Z",
-  "today_id": "2026-12-16",
+  "updated_at": "2026-12-17T01:57:07Z",
+  "today_id": "2026-12-17",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -4464,6 +4464,53 @@
       },
       "content_id": "ep-ch04-02",
       "concept_id": "response-speed-versus-accuracy"
+    },
+    {
+      "id": "2026-12-17",
+      "date": "2026-12-17",
+      "quote": {
+        "zh-Hans": "孩子已经读懂一本书，下一步不一定是换更难的书。试试同等难度的不同题材，或自己编一个结尾，也是在拓展学习。教育中的“丰富化”强调增加新的体验与思考，而不只是多做几份相似练习。",
+        "en": "Once a child understands a book, the next step need not be a harder one. Exploring different genres at the same reading level or inventing an ending also broadens learning. Educational enrichment adds new experiences and thinking, rather than simply more similar exercises.",
+        "ja": "本を理解できたら、次は必ず難しい本に進む必要はありません。同じ難しさで違う題材を読んだり、結末を自分で考えたりすることも学びを広げます。教育でいう「拡充」は、似た練習を増やすだけでなく、新しい経験や考える機会を加えることです。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-17.jpg",
+      "image_filename": "2026-12-17.jpg",
+      "image_path": "images/2026-12-17.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "71–72",
+        "pdf_pages": "71–72",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书区分丰富化与加速，举同阅读水平扩展体裁及创作为例。编结尾为家庭延伸；不是已验证干预效果。",
+      "practical_takeaway": "",
+      "topic": "学有余力，可以学得更丰富",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "30002766",
+        "photographer": "Bianca Kida",
+        "url": "https://www.pexels.com/photo/serene-ocean-sunset-with-pastel-skies-30002766/",
+        "perceptual_hash": "0000000000000000",
+        "width": 1440,
+        "height": 960
+      },
+      "content_id": "ep-ch04-03",
+      "concept_id": "enrichment-breadth-not-workload"
     }
   ]
 }

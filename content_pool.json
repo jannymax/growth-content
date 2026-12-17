@@ -7056,7 +7056,7 @@
     {
       "id": "ep-ch04-03",
       "concept_id": "enrichment-breadth-not-workload",
-      "status": "ready",
+      "status": "published",
       "topic": "学有余力，可以学得更丰富",
       "quote": {
         "zh-Hans": "孩子已经读懂一本书，下一步不一定是换更难的书。试试同等难度的不同题材，或自己编一个结尾，也是在拓展学习。教育中的“丰富化”强调增加新的体验与思考，而不只是多做几份相似练习。",
@@ -7089,7 +7089,9 @@
         "reviewed_at": "2026-12-07",
         "note": "User approved all 15 Chinese entries and photos; English and Japanese translations reviewed for meaning and limits."
       },
-      "photo_candidate": "30002766"
+      "photo_candidate": "30002766",
+      "published_date": "2026-12-17",
+      "published_at": "2026-12-17T01:57:07Z"
     },
     {
       "id": "ep-ch04-04",
