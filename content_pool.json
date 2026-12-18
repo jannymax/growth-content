@@ -7096,7 +7096,7 @@
     {
       "id": "ep-ch04-04",
       "concept_id": "gender-average-not-individual-forecast",
-      "status": "ready",
+      "status": "published",
       "topic": "别用性别替孩子选兴趣",
       "quote": {
         "zh-Hans": "即使某项能力存在男女平均差异，也不能据此判断一个孩子擅长什么。喜欢机械的女孩、喜欢讲故事的男孩，都不需要符合某种性别模板。选活动时，看孩子实际的兴趣和表现，比照着“男孩应该”“女孩应该”更合适。",
@@ -7129,7 +7129,9 @@
         "reviewed_at": "2026-12-07",
         "note": "User approved all 15 Chinese entries and photos; English and Japanese translations reviewed for meaning and limits."
       },
-      "photo_candidate": "28985750"
+      "photo_candidate": "28985750",
+      "published_date": "2026-12-18",
+      "published_at": "2026-12-18T01:02:30Z"
     },
     {
       "id": "ep-ch04-05",

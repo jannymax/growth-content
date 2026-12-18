@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T01:57:07Z",
-  "today_id": "2026-12-17",
+  "updated_at": "2026-12-18T01:02:30Z",
+  "today_id": "2026-12-18",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -4511,6 +4511,53 @@
       },
       "content_id": "ep-ch04-03",
       "concept_id": "enrichment-breadth-not-workload"
+    },
+    {
+      "id": "2026-12-18",
+      "date": "2026-12-18",
+      "quote": {
+        "zh-Hans": "即使某项能力存在男女平均差异，也不能据此判断一个孩子擅长什么。喜欢机械的女孩、喜欢讲故事的男孩，都不需要符合某种性别模板。选活动时，看孩子实际的兴趣和表现，比照着“男孩应该”“女孩应该”更合适。",
+        "en": "Even when boys and girls differ on average in a skill, that does not tell us what an individual child is good at. A girl who enjoys machines or a boy who enjoys storytelling need not fit a gender stereotype. Choose activities by the child's actual interests and abilities rather than what boys or girls 'should' do.",
+        "ja": "ある能力に男女の平均的な差があっても、一人の子の得意なことは判断できません。機械が好きな女の子も、物語を語るのが好きな男の子も、性別の型に合わせる必要はありません。活動は「男の子だから」「女の子だから」ではなく、本人の興味や実際の様子から選べます。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-18.jpg",
+      "image_filename": "2026-12-18.jpg",
+      "image_path": "images/2026-12-18.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "66、72–75",
+        "pdf_pages": "66、72–75",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书群体差异不覆盖个体，性别角色含社会期待；例子为家庭延伸。不复述旧版具体性别差异幅度。",
+      "practical_takeaway": "",
+      "topic": "别用性别替孩子选兴趣",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "28985750",
+        "photographer": "Alex Moliski",
+        "url": "https://www.pexels.com/photo/sunrise-over-misty-mountain-range-in-washington-28985750/",
+        "perceptual_hash": "1f1f3b3b170f7800",
+        "width": 1440,
+        "height": 823
+      },
+      "content_id": "ep-ch04-04",
+      "concept_id": "gender-average-not-individual-forecast"
     }
   ]
 }
