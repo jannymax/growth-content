@@ -7136,7 +7136,7 @@
     {
       "id": "ep-ch04-05",
       "concept_id": "feedback-attention-gender-expectations",
-      "status": "ready",
+      "status": "published",
       "topic": "夸奖里，也藏着大人的期待",
       "quote": {
         "zh-Hans": "同样完成一件事，如果女孩总被夸“乖”，男孩总被夸“有本事”，孩子听到的评价重点就不同。家长可以留意：自己有没有同样看见女孩的能力、男孩的体贴，而不是只表扬符合性别期待的表现。",
@@ -7169,7 +7169,9 @@
         "reviewed_at": "2026-12-07",
         "note": "User approved all 15 Chinese entries and photos; English and Japanese translations reviewed for meaning and limits."
       },
-      "photo_candidate": "34095239"
+      "photo_candidate": "34095239",
+      "published_date": "2026-12-19",
+      "published_at": "2026-12-19T00:55:55Z"
     },
     {
       "id": "ep-ch04-06",

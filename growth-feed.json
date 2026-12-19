@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T01:02:30Z",
-  "today_id": "2026-12-18",
+  "updated_at": "2026-12-19T00:55:55Z",
+  "today_id": "2026-12-19",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -4558,6 +4558,53 @@
       },
       "content_id": "ep-ch04-04",
       "concept_id": "gender-average-not-individual-forecast"
+    },
+    {
+      "id": "2026-12-19",
+      "date": "2026-12-19",
+      "quote": {
+        "zh-Hans": "同样完成一件事，如果女孩总被夸“乖”，男孩总被夸“有本事”，孩子听到的评价重点就不同。家长可以留意：自己有没有同样看见女孩的能力、男孩的体贴，而不是只表扬符合性别期待的表现。",
+        "en": "If girls are always praised for being 'good' and boys for being 'capable' after the same achievement, they hear different priorities. Parents can notice whether they also recognize girls' competence and boys' consideration, rather than praising only behavior that matches gender expectations.",
+        "ja": "同じことを成し遂げても、女の子にはいつも「いい子」、男の子には「よくできる」と言うなら、評価される点が異なります。性別への期待に合う行動だけでなく、女の子の能力や男の子の思いやりにも同じように目を向けているか、振り返れます。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-19.jpg",
+      "image_filename": "2026-12-19.jpg",
+      "image_path": "images/2026-12-19.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "74–75",
+        "pdf_pages": "74–75",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书讨论课堂反馈按性别分配的历史研究；正文使用假设情境，未断言所有家长如此。家庭延伸是检查评价关注点，区别于历史努力/聪明表扬。",
+      "practical_takeaway": "",
+      "topic": "夸奖里，也藏着大人的期待",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "34095239",
+        "photographer": "Ahmet Yüksek ✪",
+        "url": "https://www.pexels.com/photo/breathtaking-sunrise-over-misty-alpine-mountains-34095239/",
+        "perceptual_hash": "5b7fd7eb991971e9",
+        "width": 1440,
+        "height": 961
+      },
+      "content_id": "ep-ch04-05",
+      "concept_id": "feedback-attention-gender-expectations"
     }
   ]
 }
