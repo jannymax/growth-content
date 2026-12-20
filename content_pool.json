@@ -7176,7 +7176,7 @@
     {
       "id": "ep-ch04-06",
       "concept_id": "quiet-children-attention-allocation",
-      "status": "ready",
+      "status": "published",
       "topic": "安静的孩子，也需要被留意",
       "quote": {
         "zh-Hans": "在一群孩子里，常提问、常打断的人更容易得到回应，安静的孩子则可能被忽略。安静只能说明他没有主动发声，不能说明他没有困难。家长了解在校情况时，也可以问问老师：他遇到不会的事情，会怎样求助？",
@@ -7209,7 +7209,9 @@
         "reviewed_at": "2026-12-07",
         "note": "User approved all 15 Chinese entries and photos; English and Japanese translations reviewed for meaning and limits."
       },
-      "photo_candidate": "34431334"
+      "photo_candidate": "34431334",
+      "published_date": "2026-12-20",
+      "published_at": "2026-12-20T00:11:08Z"
     },
     {
       "id": "ep-ch04-07",

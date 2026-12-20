@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T00:55:55Z",
-  "today_id": "2026-12-19",
+  "updated_at": "2026-12-20T00:11:08Z",
+  "today_id": "2026-12-20",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -4605,6 +4605,53 @@
       },
       "content_id": "ep-ch04-05",
       "concept_id": "feedback-attention-gender-expectations"
+    },
+    {
+      "id": "2026-12-20",
+      "date": "2026-12-20",
+      "quote": {
+        "zh-Hans": "在一群孩子里，常提问、常打断的人更容易得到回应，安静的孩子则可能被忽略。安静只能说明他没有主动发声，不能说明他没有困难。家长了解在校情况时，也可以问问老师：他遇到不会的事情，会怎样求助？",
+        "en": "In a group, children who ask questions or interrupt often receive more responses, while quiet children may be overlooked. Being quiet means a child has not spoken up, not that they have no difficulties. Parents can ask the teacher how the child seeks help when something is hard.",
+        "ja": "集団では、よく質問したり話に入ったりする子に応答が集まり、静かな子が見過ごされることがあります。自分から話さないからといって、困っていないとは限りません。学校での様子を聞くときは、「わからないことがあると、どうやって助けを求めますか」と先生に尋ねられます。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-20.jpg",
+      "image_filename": "2026-12-20.jpg",
+      "image_path": "images/2026-12-20.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "74",
+        "pdf_pages": "74",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书讨论互动机会分配及主动发言影响注意。家庭与安静孩子情境是延伸，不是诊断，也不把安静等同有困难。",
+      "practical_takeaway": "",
+      "topic": "安静的孩子，也需要被留意",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "34431334",
+        "photographer": "Jordi Costa Tomé",
+        "url": "https://www.pexels.com/photo/misty-mountain-scene-at-sunrise-with-lake-reflection-34431334/",
+        "perceptual_hash": "0e0707130f0f0f07",
+        "width": 1440,
+        "height": 960
+      },
+      "content_id": "ep-ch04-06",
+      "concept_id": "quiet-children-attention-allocation"
     }
   ]
 }
