@@ -740,6 +740,84 @@
       "number": 15,
       "approved_on": "2026-12-07",
       "approval": "User approved 15-entry review batch"
+    },
+    {
+      "id": "40990414",
+      "photographer": "Timur Minovarov",
+      "page": "https://www.pexels.com/photo/serene-misty-mountain-landscape-at-sunrise-40990414/",
+      "license": "https://www.pexels.com/license/",
+      "file": "curated/photos/40990414.jpg",
+      "width": 1440,
+      "height": 2160,
+      "status": "approved",
+      "approved_on": "2026-12-21",
+      "review": "斜坡与淡粉晨雾留白",
+      "approval": "Weekly editorial review"
+    },
+    {
+      "id": "14700003",
+      "photographer": "Ayşegül Aytören",
+      "page": "https://www.pexels.com/photo/sunset-over-calm-sea-14700003/",
+      "license": "https://www.pexels.com/license/",
+      "file": "curated/photos/14700003.jpg",
+      "width": 1440,
+      "height": 2160,
+      "status": "approved",
+      "approved_on": "2026-12-21",
+      "review": "冷蓝水面与细长金色倒影",
+      "approval": "Weekly editorial review"
+    },
+    {
+      "id": "35141682",
+      "photographer": "Abhishek Biradar",
+      "page": "https://www.pexels.com/photo/aerial-view-of-misty-mountain-landscape-35141682/",
+      "license": "https://www.pexels.com/license/",
+      "file": "curated/photos/35141682.jpg",
+      "width": 1440,
+      "height": 810,
+      "status": "approved",
+      "approved_on": "2026-12-21",
+      "review": "青山层叠，云带自然过渡",
+      "approval": "Weekly editorial review"
+    },
+    {
+      "id": "32589848",
+      "photographer": "Alexander Mass",
+      "page": "https://www.pexels.com/photo/moody-wildflower-meadow-at-dusk-32589848/",
+      "license": "https://www.pexels.com/license/",
+      "file": "curated/photos/32589848.jpg",
+      "width": 1440,
+      "height": 2160,
+      "status": "approved",
+      "approved_on": "2026-12-21",
+      "review": "暗绿暮色托起微亮草花",
+      "approval": "Weekly editorial review"
+    },
+    {
+      "id": "39898909",
+      "photographer": "Emre Ayata",
+      "page": "https://www.pexels.com/photo/vibrant-sunset-over-tranquil-ocean-39898909/",
+      "license": "https://www.pexels.com/license/",
+      "file": "curated/photos/39898909.jpg",
+      "width": 1440,
+      "height": 2160,
+      "status": "approved",
+      "approved_on": "2026-12-21",
+      "review": "橙色天光与小船剪影呈现尺度",
+      "approval": "Weekly editorial review"
+    },
+    {
+      "id": "4045714",
+      "photographer": "Eric Goverde",
+      "page": "https://www.pexels.com/photo/sun-setting-over-the-mountains-4045714/",
+      "license": "https://www.pexels.com/license/",
+      "file": "curated/photos/4045714.jpg",
+      "width": 1440,
+      "height": 964,
+      "status": "approved",
+      "approved_on": "2026-12-21",
+      "review": "暗紫山谷与橙金日光分层",
+      "approval": "Weekly editorial review"
     }
   ]
 }
