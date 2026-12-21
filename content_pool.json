@@ -7652,13 +7652,13 @@
     },
     {
       "id": "ep-ch05-03",
-      "concept_id": "accessible-participation-role",
-      "topic": "一起参加，能做哪一步",
+      "concept_id": "inattention-task-difficulty-alternatives",
+      "topic": "同样的表现，可能有不同的原因",
       "status": "ready",
       "quote": {
-        "zh-Hans": "孩子行动不便，班级要去观察植物。家长和老师可以一起看看，哪条路线方便他到达，在哪儿能靠近植物亲手观察。讨论活动安排时，除了能不能去，还要问他到了以后能参与哪些环节。",
-        "en": "For a child with limited mobility joining a class plant study, parents and teachers can check which route is accessible and where the child can get close to examine plants. Consider what the child can take part in once there, as well as whether they can attend.",
-        "ja": "移動に困難のある子がクラスで植物を観察するなら、通りやすい道や、植物に近づいて観察できる場所を先生と一緒に探せます。行けるかに加え、現地で何に参加できるかも考えます。"
+        "zh-Hans": "孩子上课经常走神，可能是听不懂，也可能是内容早已掌握，缺少挑战。相似的行为背后，原因可能截然不同。了解孩子在什么情况下容易走神，有助于找到更合适的解决办法。",
+        "en": "A child who often loses focus in class may struggle to follow the lesson or may already know the material and find it unchallenging. Similar behavior can have very different causes. Noticing when your child tends to lose focus can help you find a better way to support them.",
+        "ja": "授業中によく気がそれるのは、話が理解できないからかもしれませんし、すでに知っている内容で物足りないからかもしれません。同じように見える行動でも、理由はさまざまです。どんなときに気がそれやすいかを知ると、その子に合った工夫を考えやすくなります。"
       },
       "source": {
         "title": "Educational Psychology",
@@ -7668,14 +7668,14 @@
         ],
         "edition": "Second Edition",
         "year": 2009,
-        "chapter": "5. Students with special educational needs",
-        "pages": "88–89",
-        "pdf_pages": "88–89",
+        "chapter": "5. Students with special educational needs; 4. Student diversity",
+        "pages": "91, 71",
+        "pdf_pages": "91, 71",
         "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
         "license": "CC BY 3.0",
         "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
       },
-      "source_summary": "原书要点与家庭应用：尽可能保留共同活动机会。家庭延伸为出行路线与参与环节，不作法律说明。",
+      "source_summary": "第5章讨论表现随情境变化，第4章讨论挑战不足可能引发无聊。听不懂和已经掌握是家庭观察的两种可能解释，不能凭走神推断原因或作诊断。",
       "practical_takeaway": "",
       "review": {
         "source_checked": true,
@@ -7683,7 +7683,7 @@
         "semantic_dedup_checked": true,
         "translations_checked": true,
         "reviewed_at": "2026-12-21",
-        "approval": "Editorial review under weekly authorization"
+        "approval": "User approved revised Chinese copy; translations reviewed"
       }
     },
     {
@@ -7760,13 +7760,13 @@
     },
     {
       "id": "ep-ch05-06",
-      "concept_id": "cross-setting-support-team",
-      "topic": "家长能补充哪些线索",
+      "concept_id": "independence-environmental-cues",
+      "topic": "为什么孩子在家能做到，在学校却做不到？",
       "status": "ready",
       "quote": {
-        "zh-Hans": "孩子在家能独立收拾书包，在学校却常漏东西。和老师交流时，不妨说说家里门边贴着课表，孩子每天会照着核对。两边的表现都可能属实，差别有时就在孩子能用上哪些提示。",
-        "en": "A child who packs independently at home may forget things at school. Tell the teacher if your child checks a timetable by the door each day. Both observations can be accurate. The difference may lie in the cues available in each setting.",
-        "ja": "家では自分で持ち物をそろえられても、学校では忘れ物が多いことがあります。玄関の時間割を毎日見て確認しているなら、先生にも伝えてみましょう。どちらの観察も正しく、使える手がかりが違う場合があります。"
+        "zh-Hans": "孩子在家能独立整理书包，到了学校却经常丢三落四。仔细观察才发现，家里的墙上贴着课表，他每天都会照着检查。孩子表现出的独立能力，有时也得益于环境中那些容易被忽略的帮助。",
+        "en": "A child packs their schoolbag independently at home but often forgets things at school. A closer look reveals a timetable on the wall at home that the child checks every day. Sometimes the independence we see depends in part on easily overlooked support in the environment.",
+        "ja": "家では一人でかばんの中身をそろえられるのに、学校では忘れ物が多い子がいます。よく見ると、家では毎日、壁に貼った時間割を見ながら持ち物を確認していました。子どもが一人でできている背景には、見落としがちな周囲の助けがあることもあります。"
       },
       "source": {
         "title": "Educational Psychology",
@@ -7783,7 +7783,7 @@
         "license": "CC BY 3.0",
         "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
       },
-      "source_summary": "原书要点与家庭应用：团队汇集家长和教师的信息。书包与提示为家庭假设示例，未断言原因。",
+      "source_summary": "原书讨论汇集家庭和教师的观察以及情境差异。课表帮助整理书包是家庭应用举例，不能据此断定所有遗漏的原因。",
       "practical_takeaway": "",
       "review": {
         "source_checked": true,
@@ -7791,7 +7791,7 @@
         "semantic_dedup_checked": true,
         "translations_checked": true,
         "reviewed_at": "2026-12-21",
-        "approval": "Editorial review under weekly authorization"
+        "approval": "User approved revised Chinese copy; translations reviewed"
       }
     }
   ]
