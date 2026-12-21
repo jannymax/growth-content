@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T00:11:08Z",
-  "today_id": "2026-12-20",
+  "updated_at": "2026-12-21T00:47:08Z",
+  "today_id": "2026-12-21",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -4652,6 +4652,53 @@
       },
       "content_id": "ep-ch04-06",
       "concept_id": "quiet-children-attention-allocation"
+    },
+    {
+      "id": "2026-12-21",
+      "date": "2026-12-21",
+      "quote": {
+        "zh-Hans": "双语孩子可能用中文讲家里的事更顺，用英语讲学校的事更顺。语言能力与使用场景、接触和练习有关，两种语言不必在每个话题上都一样熟。只用一种语言、一个话题来考他，容易低估他已经会的东西。",
+        "en": "A bilingual child may talk more easily about home in Chinese and school in English. Language skills reflect contexts of use, exposure, and practice; the two languages need not be equally fluent on every topic. Testing only one language and topic can underestimate what the child knows.",
+        "ja": "中国語では家庭のことを、英語では学校のことを話しやすい子もいます。言語能力は、使う場面や触れる量、練習に関わります。すべての話題で二つの言語が同じように得意である必要はありません。一つの言語と話題だけで確かめると、できることを過小評価する場合があります。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-21.jpg",
+      "image_filename": "2026-12-21.jpg",
+      "image_path": "images/2026-12-21.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "76",
+        "pdf_pages": "76",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书描述双语熟练度及使用场景差异；ASHA当前指南支持按情境和话题发展。家庭考查例子为延伸，区别于第1章一般语言理解与知识表现。",
+      "practical_takeaway": "",
+      "topic": "两种语言，不必样样一样熟",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "34742289",
+        "photographer": "Septimiu Lupea",
+        "url": "https://www.pexels.com/photo/serene-misty-mountains-at-sunrise-34742289/",
+        "perceptual_hash": "1f1f3f30100fb0bc",
+        "width": 1440,
+        "height": 810
+      },
+      "content_id": "ep-ch04-07",
+      "concept_id": "bilingual-domain-specific-proficiency"
     }
   ]
 }

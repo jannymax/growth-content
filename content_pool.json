@@ -7216,7 +7216,7 @@
     {
       "id": "ep-ch04-07",
       "concept_id": "bilingual-domain-specific-proficiency",
-      "status": "ready",
+      "status": "published",
       "topic": "两种语言，不必样样一样熟",
       "quote": {
         "zh-Hans": "双语孩子可能用中文讲家里的事更顺，用英语讲学校的事更顺。语言能力与使用场景、接触和练习有关，两种语言不必在每个话题上都一样熟。只用一种语言、一个话题来考他，容易低估他已经会的东西。",
@@ -7256,7 +7256,9 @@
           "url": "https://helpingyoucommunicate.org/article/learning-more-than-one-language",
           "scope": "Current professional guidance on exposure, use contexts, practice and caregivers comfortable language."
         }
-      ]
+      ],
+      "published_date": "2026-12-21",
+      "published_at": "2026-12-21T00:47:08Z"
     },
     {
       "id": "ep-ch04-08",
