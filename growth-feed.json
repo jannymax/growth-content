@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T00:47:08Z",
-  "today_id": "2026-12-21",
+  "updated_at": "2026-12-22T02:55:32Z",
+  "today_id": "2026-12-22",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -4699,6 +4699,53 @@
       },
       "content_id": "ep-ch04-07",
       "concept_id": "bilingual-domain-specific-proficiency"
+    },
+    {
+      "id": "2026-12-22",
+      "date": "2026-12-22",
+      "quote": {
+        "zh-Hans": "孩子能用一种语言顺畅聊天，并不意味着已经能读懂这种语言的文章、写清楚自己的想法。听说与读写是不同的能力。判断外语学得怎样，需要分别看，不能只凭几句流利的对话。",
+        "en": "Speaking a language fluently in conversation does not necessarily mean a child can understand articles or express ideas clearly in writing. Listening and speaking differ from reading and writing. Assess foreign-language learning across these skills, not just a few fluent exchanges.",
+        "ja": "ある言語で流暢に会話できても、その言語の文章を理解したり、自分の考えを明確に書いたりできるとは限りません。聞く・話す力と、読む・書く力は異なります。外国語の習得は、数回の流暢なやり取りだけでなく、それぞれの力を見て判断します。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-22.jpg",
+      "image_filename": "2026-12-22.jpg",
+      "image_path": "images/2026-12-22.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "76",
+        "pdf_pages": "76",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书指出口语满意而读写困难的双语情况。家庭外语判断为延伸；不引入未核验的学术语言习得年限。",
+      "practical_takeaway": "",
+      "topic": "会聊天，不等于会读写",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "31716791",
+        "photographer": "Marcelo Mora",
+        "url": "https://www.pexels.com/photo/misty-mountain-sunrise-with-vibrant-sky-31716791/",
+        "perceptual_hash": "0f0f1f0e0f0f0f07",
+        "width": 1440,
+        "height": 960
+      },
+      "content_id": "ep-ch04-08",
+      "concept_id": "oral-fluency-versus-literacy"
     }
   ]
 }

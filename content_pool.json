@@ -7263,7 +7263,7 @@
     {
       "id": "ep-ch04-08",
       "concept_id": "oral-fluency-versus-literacy",
-      "status": "ready",
+      "status": "published",
       "topic": "会聊天，不等于会读写",
       "quote": {
         "zh-Hans": "孩子能用一种语言顺畅聊天，并不意味着已经能读懂这种语言的文章、写清楚自己的想法。听说与读写是不同的能力。判断外语学得怎样，需要分别看，不能只凭几句流利的对话。",
@@ -7296,7 +7296,9 @@
         "reviewed_at": "2026-12-07",
         "note": "User approved all 15 Chinese entries and photos; English and Japanese translations reviewed for meaning and limits."
       },
-      "photo_candidate": "31716791"
+      "photo_candidate": "31716791",
+      "published_date": "2026-12-22",
+      "published_at": "2026-12-22T02:55:32Z"
     },
     {
       "id": "ep-ch04-09",
