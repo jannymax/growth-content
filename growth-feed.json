@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T02:55:32Z",
-  "today_id": "2026-12-22",
+  "updated_at": "2026-12-23T01:49:31Z",
+  "today_id": "2026-12-23",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -4746,6 +4746,53 @@
       },
       "content_id": "ep-ch04-08",
       "concept_id": "oral-fluency-versus-literacy"
+    },
+    {
+      "id": "2026-12-23",
+      "date": "2026-12-23",
+      "quote": {
+        "zh-Hans": "孩子开始更多地使用第二语言后，原来熟悉的母语也可能逐渐生疏。母语并不会因为小时候学过，就自动保持。继续用它聊生活、读书、和家人交流，是给孩子保留实际使用的机会。",
+        "en": "As a child uses a second language more, a once-familiar home language may become less fluent. Learning it early does not ensure it will be maintained automatically. Talking about daily life, reading, and communicating with family in that language preserve opportunities to use it.",
+        "ja": "第二言語を使うことが増えると、慣れ親しんだ母語が以前ほど使えなくなる場合もあります。幼いころに覚えた言語も、自動的に保たれるわけではありません。その言語で日常を話し、本を読み、家族と交流することが、使う機会を保ちます。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-23.jpg",
+      "image_filename": "2026-12-23.jpg",
+      "image_path": "images/2026-12-23.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "77",
+        "pdf_pages": "77",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书语言流失及家庭交流；实践活动为家庭延伸。ASHA指南核对使用和练习的必要性；不复述旧版母语流失必然妨碍二语速度的强因果。",
+      "practical_takeaway": "",
+      "topic": "母语也需要继续使用",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "32006757",
+        "photographer": "Jordi Costa Tomé",
+        "url": "https://www.pexels.com/photo/dramatic-mountain-sunrise-with-misty-clouds-32006757/",
+        "perceptual_hash": "0707030307330e07",
+        "width": 1440,
+        "height": 960
+      },
+      "content_id": "ep-ch04-09",
+      "concept_id": "heritage-language-maintenance"
     }
   ]
 }

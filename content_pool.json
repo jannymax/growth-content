@@ -7303,7 +7303,7 @@
     {
       "id": "ep-ch04-09",
       "concept_id": "heritage-language-maintenance",
-      "status": "ready",
+      "status": "published",
       "topic": "母语也需要继续使用",
       "quote": {
         "zh-Hans": "孩子开始更多地使用第二语言后，原来熟悉的母语也可能逐渐生疏。母语并不会因为小时候学过，就自动保持。继续用它聊生活、读书、和家人交流，是给孩子保留实际使用的机会。",
@@ -7343,7 +7343,9 @@
           "url": "https://helpingyoucommunicate.org/article/learning-more-than-one-language",
           "scope": "Current professional guidance on exposure, use contexts, practice and caregivers comfortable language."
         }
-      ]
+      ],
+      "published_date": "2026-12-23",
+      "published_at": "2026-12-23T01:49:31Z"
     },
     {
       "id": "ep-ch04-10",
