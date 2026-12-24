@@ -7350,7 +7350,7 @@
     {
       "id": "ep-ch04-10",
       "concept_id": "parent-comfortable-language-quality",
-      "status": "ready",
+      "status": "published",
       "topic": "陪孩子说话，用你表达得好的语言",
       "quote": {
         "zh-Hans": "想帮孩子学外语，家长不必把所有亲子交流都换成自己不熟练的语言。用自己表达得自然、丰富的语言，讲清一件事、聊透一个想法，同样有价值；外语的接触和练习，可以另外安排。",
@@ -7390,7 +7390,9 @@
           "url": "https://helpingyoucommunicate.org/article/learning-more-than-one-language",
           "scope": "Current professional guidance on exposure, use contexts, practice and caregivers comfortable language."
         }
-      ]
+      ],
+      "published_date": "2026-12-24",
+      "published_at": "2026-12-24T01:59:51Z"
     },
     {
       "id": "ep-ch04-11",

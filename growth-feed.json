@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T01:49:31Z",
-  "today_id": "2026-12-23",
+  "updated_at": "2026-12-24T01:59:51Z",
+  "today_id": "2026-12-24",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -4793,6 +4793,53 @@
       },
       "content_id": "ep-ch04-09",
       "concept_id": "heritage-language-maintenance"
+    },
+    {
+      "id": "2026-12-24",
+      "date": "2026-12-24",
+      "quote": {
+        "zh-Hans": "想帮孩子学外语，家长不必把所有亲子交流都换成自己不熟练的语言。用自己表达得自然、丰富的语言，讲清一件事、聊透一个想法，同样有价值；外语的接触和练习，可以另外安排。",
+        "en": "Helping a child learn a foreign language does not require switching all family conversations to a language the parent speaks less comfortably. Explaining events and exploring ideas in a language the parent uses naturally and richly also has value. Foreign-language exposure and practice can be arranged separately.",
+        "ja": "外国語を学ばせたいからといって、親子の会話をすべて親の不得意な言語に変える必要はありません。自然で豊かに話せる言語で、出来事を説明し、考えを深めることにも価値があります。外国語に触れて練習する機会は、別に設けられます。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-24.jpg",
+      "image_filename": "2026-12-24.jpg",
+      "image_path": "images/2026-12-24.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "76–77",
+        "pdf_pages": "76–77",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书双语保留和家庭沟通为主题；ASHA当前指南直接建议用家长最舒适语言。另行安排外语机会是家庭应用，不主张母语独自替代外语输入。",
+      "practical_takeaway": "",
+      "topic": "陪孩子说话，用你表达得好的语言",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "36016386",
+        "photographer": "Meriç Tuna",
+        "url": "https://www.pexels.com/photo/tranquil-ocean-waves-at-sunset-36016386/",
+        "perceptual_hash": "011f80dfcfa35851",
+        "width": 1440,
+        "height": 2160
+      },
+      "content_id": "ep-ch04-10",
+      "concept_id": "parent-comfortable-language-quality"
     }
   ]
 }
