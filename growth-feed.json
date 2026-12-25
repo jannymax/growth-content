@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T01:59:51Z",
-  "today_id": "2026-12-24",
+  "updated_at": "2026-12-25T01:56:32Z",
+  "today_id": "2026-12-25",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -4840,6 +4840,53 @@
       },
       "content_id": "ep-ch04-10",
       "concept_id": "parent-comfortable-language-quality"
+    },
+    {
+      "id": "2026-12-25",
+      "date": "2026-12-25",
+      "quote": {
+        "zh-Hans": "有些家庭要求孩子看着大人说话，有些家庭却把避开直视当作尊重。眼神的含义也受交往习惯影响。孩子没有看着你时，不能只凭这一点判断他没听、心虚或没礼貌。",
+        "en": "Some families expect children to look at adults when speaking; others regard avoiding a direct gaze as respectful. Eye contact also reflects social conventions. A child not looking at you is not, on that evidence alone, inattentive, guilty, or rude.",
+        "ja": "大人の目を見て話すことを求める家庭もあれば、直視を避けることを敬意と捉える家庭もあります。視線の意味は、交わり方の習慣にも左右されます。目を合わせないことだけで、聞いていない、後ろめたい、失礼だとは判断できません。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-25.jpg",
+      "image_filename": "2026-12-25.jpg",
+      "image_path": "images/2026-12-25.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "77–78",
+        "pdf_pages": "77–78",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书文化眼神规范差异；不把特定族群固定归类。家庭解释是应用，不排除其他原因。",
+      "practical_takeaway": "",
+      "topic": "没看着你，不一定是不尊重",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "38854051",
+        "photographer": "Christian Skiada",
+        "url": "https://www.pexels.com/photo/tranquil-ocean-horizon-at-sunset-38854051/",
+        "perceptual_hash": "7f7f7f3f3ffffe7e",
+        "width": 1440,
+        "height": 1080
+      },
+      "content_id": "ep-ch04-11",
+      "concept_id": "eye-contact-cultural-interpretation"
     }
   ]
 }

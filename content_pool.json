@@ -7397,7 +7397,7 @@
     {
       "id": "ep-ch04-11",
       "concept_id": "eye-contact-cultural-interpretation",
-      "status": "ready",
+      "status": "published",
       "topic": "没看着你，不一定是不尊重",
       "quote": {
         "zh-Hans": "有些家庭要求孩子看着大人说话，有些家庭却把避开直视当作尊重。眼神的含义也受交往习惯影响。孩子没有看着你时，不能只凭这一点判断他没听、心虚或没礼貌。",
@@ -7430,7 +7430,9 @@
         "reviewed_at": "2026-12-07",
         "note": "User approved all 15 Chinese entries and photos; English and Japanese translations reviewed for meaning and limits."
       },
-      "photo_candidate": "38854051"
+      "photo_candidate": "38854051",
+      "published_date": "2026-12-25",
+      "published_at": "2026-12-25T01:56:32Z"
     },
     {
       "id": "ep-ch04-12",
