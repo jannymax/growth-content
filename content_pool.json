@@ -7437,7 +7437,7 @@
     {
       "id": "ep-ch04-12",
       "concept_id": "conversation-pause-conventions",
-      "status": "ready",
+      "status": "published",
       "topic": "接话的快慢，也有不同习惯",
       "quote": {
         "zh-Hans": "有的家庭说话接得快，有的习惯等对方停一会儿再开口。孩子把熟悉的节奏带到别处，可能被误会成抢话或不愿回答。教他适应新的交谈规则，比直接认定他没礼貌更准确。",
@@ -7470,7 +7470,9 @@
         "reviewed_at": "2026-12-07",
         "note": "User approved all 15 Chinese entries and photos; English and Japanese translations reviewed for meaning and limits."
       },
-      "photo_candidate": "39931628"
+      "photo_candidate": "39931628",
+      "published_date": "2026-12-26",
+      "published_at": "2026-12-26T01:52:25Z"
     },
     {
       "id": "ep-ch04-13",

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T01:56:32Z",
-  "today_id": "2026-12-25",
+  "updated_at": "2026-12-26T01:52:25Z",
+  "today_id": "2026-12-26",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -4887,6 +4887,53 @@
       },
       "content_id": "ep-ch04-11",
       "concept_id": "eye-contact-cultural-interpretation"
+    },
+    {
+      "id": "2026-12-26",
+      "date": "2026-12-26",
+      "quote": {
+        "zh-Hans": "有的家庭说话接得快，有的习惯等对方停一会儿再开口。孩子把熟悉的节奏带到别处，可能被误会成抢话或不愿回答。教他适应新的交谈规则，比直接认定他没礼貌更准确。",
+        "en": "Some families respond quickly in conversation; others pause after a speaker finishes. When children bring familiar rhythms to a different setting, they may be mistaken for interrupting or being unwilling to answer. Helping them learn the new conversational rules is more accurate than simply labeling them rude.",
+        "ja": "すぐに言葉を返す家庭もあれば、相手が話し終えて少し待ってから話す家庭もあります。慣れたリズムを別の場に持ち込むと、割り込む子や答えたがらない子と誤解されることがあります。無礼だと決めつけるより、その場の会話のルールを教えるほうが適切です。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-26.jpg",
+      "image_filename": "2026-12-26.jpg",
+      "image_path": "images/2026-12-26.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "78",
+        "pdf_pages": "78",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书文化等待时间差异；家庭为交往规范例子。不重复历史等待支持认知切换，而聚焦沟通惯例误判。",
+      "practical_takeaway": "",
+      "topic": "接话的快慢，也有不同习惯",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "39931628",
+        "photographer": "Robert So",
+        "url": "https://www.pexels.com/photo/serene-ocean-sunset-with-rocky-island-view-39931628/",
+        "perceptual_hash": "9f3c1f0f0f1d3c9e",
+        "width": 1440,
+        "height": 1764
+      },
+      "content_id": "ep-ch04-12",
+      "concept_id": "conversation-pause-conventions"
     }
   ]
 }
