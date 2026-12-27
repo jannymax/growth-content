@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T01:52:25Z",
-  "today_id": "2026-12-26",
+  "updated_at": "2026-12-27T01:03:12Z",
+  "today_id": "2026-12-27",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -4934,6 +4934,53 @@
       },
       "content_id": "ep-ch04-12",
       "concept_id": "conversation-pause-conventions"
+    },
+    {
+      "id": "2026-12-27",
+      "date": "2026-12-27",
+      "quote": {
+        "zh-Hans": "大人明明知道答案，却反复问“这是什么”，孩子未必明白你是在检查他会不会。有些孩子更习惯用提问来获取新信息。想了解他学会了什么，可以先说清：“我想听听你怎么解释。”",
+        "en": "When adults repeatedly ask 'What is this?' despite knowing the answer, children may not realize their knowledge is being checked. Some are more used to questions that seek new information. To find out what a child has learned, explain: 'I'd like to hear how you explain it.'",
+        "ja": "答えを知っている大人が何度も「これは何？」と聞いても、子どもは知識を確かめられていると気づかないかもしれません。質問は知らないことを尋ねるためのもの、と慣れている子もいます。学んだことを知りたいなら、「あなたの説明を聞いてみたい」と先に伝えられます。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-27.jpg",
+      "image_filename": "2026-12-27.jpg",
+      "image_path": "images/2026-12-27.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "78",
+        "pdf_pages": "78",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书区分获取信息提问和已知答案测验提问，不把跨文化倾向当普遍事实。解释提问目的为家庭延伸。",
+      "practical_takeaway": "",
+      "topic": "大人明知答案，为什么还要问",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "41005683",
+        "photographer": "Henry Suwardi",
+        "url": "https://www.pexels.com/photo/misty-mountain-landscape-at-sunrise-41005683/",
+        "perceptual_hash": "fff1fbffff0329ff",
+        "width": 1440,
+        "height": 2055
+      },
+      "content_id": "ep-ch04-13",
+      "concept_id": "test-question-purpose-transparency"
     }
   ]
 }

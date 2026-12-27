@@ -7477,7 +7477,7 @@
     {
       "id": "ep-ch04-13",
       "concept_id": "test-question-purpose-transparency",
-      "status": "ready",
+      "status": "published",
       "topic": "大人明知答案，为什么还要问",
       "quote": {
         "zh-Hans": "大人明明知道答案，却反复问“这是什么”，孩子未必明白你是在检查他会不会。有些孩子更习惯用提问来获取新信息。想了解他学会了什么，可以先说清：“我想听听你怎么解释。”",
@@ -7510,7 +7510,9 @@
         "reviewed_at": "2026-12-07",
         "note": "User approved all 15 Chinese entries and photos; English and Japanese translations reviewed for meaning and limits."
       },
-      "photo_candidate": "41005683"
+      "photo_candidate": "41005683",
+      "published_date": "2026-12-27",
+      "published_at": "2026-12-27T01:03:12Z"
     },
     {
       "id": "ep-ch04-14",
