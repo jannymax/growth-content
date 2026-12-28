@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T01:03:12Z",
-  "today_id": "2026-12-27",
+  "updated_at": "2026-12-28T01:44:44Z",
+  "today_id": "2026-12-28",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -4981,6 +4981,53 @@
       },
       "content_id": "ep-ch04-13",
       "concept_id": "test-question-purpose-transparency"
+    },
+    {
+      "id": "2026-12-28",
+      "date": "2026-12-28",
+      "quote": {
+        "zh-Hans": "有些孩子喜欢当众分享成绩，有些更愿意私下得到肯定。不愿在亲友面前展示，并不能说明孩子没有自信，也可能是他不习惯成为众人焦点。表扬之前，可以先了解他是否喜欢这种方式。",
+        "en": "Some children enjoy sharing achievements publicly; others prefer private recognition. Reluctance to perform for relatives or friends does not establish a lack of confidence; a child may simply dislike being the center of attention. Before praising publicly, find out whether the child welcomes it.",
+        "ja": "成果を人前で披露したい子も、個別に認めてほしい子もいます。親戚や友人の前で披露したがらないからといって、自信がないとは限りません。注目の的になることに慣れていない場合もあります。ほめるときは、その方法を本人が好むかも考えられます。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-28.jpg",
+      "image_filename": "2026-12-28.jpg",
+      "image_path": "images/2026-12-28.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "79",
+        "pdf_pages": "79",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书讨论文化中不突出个人、公开评价引发不适。亲友展示与表扬方式为应用；不把所有不展示归因文化。",
+      "practical_takeaway": "",
+      "topic": "表扬，也要看孩子愿不愿被围观",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "30322590",
+        "photographer": "Diogo Miranda",
+        "url": "https://www.pexels.com/photo/serene-mountain-sunrise-with-misty-valleys-30322590/",
+        "perceptual_hash": "0f0f070f0f4f0f0f",
+        "width": 1440,
+        "height": 960
+      },
+      "content_id": "ep-ch04-14",
+      "concept_id": "public-recognition-preferences"
     }
   ]
 }

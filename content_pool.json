@@ -7517,7 +7517,7 @@
     {
       "id": "ep-ch04-14",
       "concept_id": "public-recognition-preferences",
-      "status": "ready",
+      "status": "published",
       "topic": "表扬，也要看孩子愿不愿被围观",
       "quote": {
         "zh-Hans": "有些孩子喜欢当众分享成绩，有些更愿意私下得到肯定。不愿在亲友面前展示，并不能说明孩子没有自信，也可能是他不习惯成为众人焦点。表扬之前，可以先了解他是否喜欢这种方式。",
@@ -7550,7 +7550,9 @@
         "reviewed_at": "2026-12-07",
         "note": "User approved all 15 Chinese entries and photos; English and Japanese translations reviewed for meaning and limits."
       },
-      "photo_candidate": "30322590"
+      "photo_candidate": "30322590",
+      "published_date": "2026-12-28",
+      "published_at": "2026-12-28T01:44:44Z"
     },
     {
       "id": "ep-ch04-15",
