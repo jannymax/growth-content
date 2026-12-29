@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T01:44:44Z",
-  "today_id": "2026-12-28",
+  "updated_at": "2026-12-29T04:02:26Z",
+  "today_id": "2026-12-29",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -5028,6 +5028,53 @@
       },
       "content_id": "ep-ch04-14",
       "concept_id": "public-recognition-preferences"
+    },
+    {
+      "id": "2026-12-29",
+      "date": "2026-12-29",
+      "quote": {
+        "zh-Hans": "有些孩子愿意和伙伴一起完成任务，却不喜欢“看谁先做完”。竞争可能让他担心输赢，或不知还能不能帮助别人。孩子不愿参加比赛时，可以先了解他排斥的是任务本身，还是这种比赛方式。",
+        "en": "Some children willingly work with peers but dislike 'Let's see who finishes first.' Competition may make them worry about winning or wonder whether helping others is still allowed. When a child avoids a contest, first consider whether they dislike the task itself or the competitive format.",
+        "ja": "仲間と一緒に課題をするのは好きでも、「誰が先に終わるかな」は苦手な子もいます。競争になると勝敗が気になったり、助け合ってよいのかわからなくなったりします。参加したがらないときは、課題そのものが嫌なのか、競争という方法が嫌なのかを確かめられます。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-29.jpg",
+      "image_filename": "2026-12-29.jpg",
+      "image_path": "images/2026-12-29.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "4. Student diversity",
+        "pages": "79",
+        "pdf_pages": "79",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书合作偏好及竞争对关系优先者的压力；家庭辨别任务与形式为延伸。区别于历史合作社交收益，不宣称合作总优于竞争。",
+      "practical_takeaway": "",
+      "topic": "不爱比赛，不等于没有动力",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "30737776",
+        "photographer": "Nishino Minase",
+        "url": "https://www.pexels.com/photo/beautiful-wildflower-field-in-golden-sunlight-30737776/",
+        "perceptual_hash": "0f2d8e0c311b264b",
+        "width": 1440,
+        "height": 961
+      },
+      "content_id": "ep-ch04-15",
+      "concept_id": "competition-versus-cooperative-motivation"
     }
   ]
 }

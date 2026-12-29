@@ -7557,7 +7557,7 @@
     {
       "id": "ep-ch04-15",
       "concept_id": "competition-versus-cooperative-motivation",
-      "status": "ready",
+      "status": "published",
       "topic": "不爱比赛，不等于没有动力",
       "quote": {
         "zh-Hans": "有些孩子愿意和伙伴一起完成任务，却不喜欢“看谁先做完”。竞争可能让他担心输赢，或不知还能不能帮助别人。孩子不愿参加比赛时，可以先了解他排斥的是任务本身，还是这种比赛方式。",
@@ -7590,7 +7590,9 @@
         "reviewed_at": "2026-12-07",
         "note": "User approved all 15 Chinese entries and photos; English and Japanese translations reviewed for meaning and limits."
       },
-      "photo_candidate": "30737776"
+      "photo_candidate": "30737776",
+      "published_date": "2026-12-29",
+      "published_at": "2026-12-29T04:02:26Z"
     },
     {
       "id": "ep-ch05-01",
