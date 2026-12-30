@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T04:02:26Z",
-  "today_id": "2026-12-29",
+  "updated_at": "2026-12-30T02:17:56Z",
+  "today_id": "2026-12-30",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -5075,6 +5075,53 @@
       },
       "content_id": "ep-ch04-15",
       "concept_id": "competition-versus-cooperative-motivation"
+    },
+    {
+      "id": "2026-12-30",
+      "date": "2026-12-30",
+      "quote": {
+        "zh-Hans": "想知道孩子是否理解故事，可以让他口述结局。若想了解他的书面表达，就得看看他怎么写。能否换一种答题方式，取决于这次究竟想了解哪种能力。",
+        "en": "To check story comprehension, ask your child to tell you the ending. To assess written expression, look at how they write. Whether a different response format works depends on the skill you want to assess.",
+        "ja": "物語の理解を確かめるなら、結末を口頭で話してもらえます。文章で表現する力を知るなら、実際に書いたものを見ます。答え方を変えられるかは、何を確かめたいかによります。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-30.jpg",
+      "image_filename": "2026-12-30.jpg",
+      "image_path": "images/2026-12-30.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "5. Students with special educational needs",
+        "pages": "87–88",
+        "pdf_pages": "87–88",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书要点与家庭应用：调整作答形式以减少无关障碍。家庭举例为口述与写作的适用区别。",
+      "practical_takeaway": "",
+      "topic": "换个方式答题",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "40990414",
+        "photographer": "Timur Minovarov",
+        "url": "https://www.pexels.com/photo/serene-misty-mountain-landscape-at-sunrise-40990414/",
+        "perceptual_hash": "0000050ffffd894d",
+        "width": 1440,
+        "height": 2160
+      },
+      "content_id": "ep-ch05-01",
+      "concept_id": "assessment-response-mode"
     }
   ]
 }

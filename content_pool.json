@@ -7598,7 +7598,7 @@
       "id": "ep-ch05-01",
       "concept_id": "assessment-response-mode",
       "topic": "换个方式答题",
-      "status": "ready",
+      "status": "published",
       "quote": {
         "zh-Hans": "想知道孩子是否理解故事，可以让他口述结局。若想了解他的书面表达，就得看看他怎么写。能否换一种答题方式，取决于这次究竟想了解哪种能力。",
         "en": "To check story comprehension, ask your child to tell you the ending. To assess written expression, look at how they write. Whether a different response format works depends on the skill you want to assess.",
@@ -7628,7 +7628,9 @@
         "translations_checked": true,
         "reviewed_at": "2026-12-21",
         "approval": "Editorial review under weekly authorization"
-      }
+      },
+      "published_date": "2026-12-30",
+      "published_at": "2026-12-30T02:17:56Z"
     },
     {
       "id": "ep-ch05-02",
