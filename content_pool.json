@@ -7636,7 +7636,7 @@
       "id": "ep-ch05-02",
       "concept_id": "portfolio-learner-commentary",
       "topic": "留下孩子修改的理由",
-      "status": "ready",
+      "status": "published",
       "quote": {
         "zh-Hans": "给孩子留作品集时，可以把初稿和改稿放在一起，记下他对“为什么这样改”的回答。成品能看出他做到了什么，两稿之间的变化和他的解释，还能让你看见他怎样判断自己的作品。",
         "en": "Keep a first draft alongside the revision and note why your child made the changes. The finished piece shows what they achieved. The changes and explanations also reveal how they evaluate their own work.",
@@ -7666,7 +7666,9 @@
         "translations_checked": true,
         "reviewed_at": "2026-12-21",
         "approval": "Editorial review under weekly authorization"
-      }
+      },
+      "published_date": "2026-12-31",
+      "published_at": "2026-12-31T01:59:47Z"
     },
     {
       "id": "ep-ch05-03",

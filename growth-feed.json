@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T02:17:56Z",
-  "today_id": "2026-12-30",
+  "updated_at": "2026-12-31T01:59:47Z",
+  "today_id": "2026-12-31",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -5122,6 +5122,53 @@
       },
       "content_id": "ep-ch05-01",
       "concept_id": "assessment-response-mode"
+    },
+    {
+      "id": "2026-12-31",
+      "date": "2026-12-31",
+      "quote": {
+        "zh-Hans": "给孩子留作品集时，可以把初稿和改稿放在一起，记下他对“为什么这样改”的回答。成品能看出他做到了什么，两稿之间的变化和他的解释，还能让你看见他怎样判断自己的作品。",
+        "en": "Keep a first draft alongside the revision and note why your child made the changes. The finished piece shows what they achieved. The changes and explanations also reveal how they evaluate their own work.",
+        "ja": "作品集には初稿と修正版を並べ、なぜ直したのかも書き留めてみましょう。完成品からはできたことが、変更点と説明からは自分の作品をどう評価したかも見えてきます。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2026-12-31.jpg",
+      "image_filename": "2026-12-31.jpg",
+      "image_path": "images/2026-12-31.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "5. Students with special educational needs",
+        "pages": "88",
+        "pdf_pages": "88",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书要点与家庭应用：作品集可结合学生反思。家庭延伸为保留两稿及修改理由。",
+      "practical_takeaway": "",
+      "topic": "留下孩子修改的理由",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "14700003",
+        "photographer": "Ayşegül Aytören",
+        "url": "https://www.pexels.com/photo/sunset-over-calm-sea-14700003/",
+        "perceptual_hash": "7f1f0f0f1f1f1f0f",
+        "width": 1440,
+        "height": 2160
+      },
+      "content_id": "ep-ch05-02",
+      "concept_id": "portfolio-learner-commentary"
     }
   ]
 }
