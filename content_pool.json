@@ -7674,7 +7674,7 @@
       "id": "ep-ch05-03",
       "concept_id": "inattention-task-difficulty-alternatives",
       "topic": "同样的表现，可能有不同的原因",
-      "status": "ready",
+      "status": "published",
       "quote": {
         "zh-Hans": "孩子上课经常走神，可能是听不懂，也可能是内容早已掌握，缺少挑战。相似的行为背后，原因可能截然不同。了解孩子在什么情况下容易走神，有助于找到更合适的解决办法。",
         "en": "A child who often loses focus in class may struggle to follow the lesson or may already know the material and find it unchallenging. Similar behavior can have very different causes. Noticing when your child tends to lose focus can help you find a better way to support them.",
@@ -7704,7 +7704,9 @@
         "translations_checked": true,
         "reviewed_at": "2026-12-21",
         "approval": "User approved revised Chinese copy; translations reviewed"
-      }
+      },
+      "published_date": "2027-01-01",
+      "published_at": "2027-01-01T02:15:43Z"
     },
     {
       "id": "ep-ch05-04",
