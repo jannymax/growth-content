@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T02:15:43Z",
-  "today_id": "2027-01-01",
+  "updated_at": "2027-01-02T02:17:12Z",
+  "today_id": "2027-01-02",
   "quotes": [
     {
       "id": "2026-05-13",
@@ -5216,6 +5216,53 @@
       },
       "content_id": "ep-ch05-03",
       "concept_id": "inattention-task-difficulty-alternatives"
+    },
+    {
+      "id": "2027-01-02",
+      "date": "2027-01-02",
+      "quote": {
+        "zh-Hans": "有的孩子把一句话里的字逐个挑出来都认识，连起来读却频频停顿。想了解孩子读书卡在哪儿，可以请他读一句没背过的短句，听听哪些词要逐字拼起来，哪些已经能一眼认出。",
+        "en": "Some children recognize every character separately yet pause often when reading a sentence. Ask your child to read a short unfamiliar sentence and listen for which words they work out character by character and which they recognize at once.",
+        "ja": "一字ずつなら読めても、文になると何度もつかえる子がいます。暗記していない短い文を読んでもらい、どの言葉を一字ずつ読み、どれをひと目で読めるか聞いてみましょう。"
+      },
+      "author": {
+        "zh-Hans": "育儿研究",
+        "en": "Parenting Insights",
+        "ja": "育児リサーチ"
+      },
+      "image_url": "https://raw.githubusercontent.com/jannymax/growth-content/main/images/2027-01-02.jpg",
+      "image_filename": "2027-01-02.jpg",
+      "image_path": "images/2027-01-02.jpg",
+      "image_name": "quotation_card_bg",
+      "source": {
+        "title": "Educational Psychology",
+        "authors": [
+          "Kelvin Seifert",
+          "Rosemary Sutton"
+        ],
+        "edition": "Second Edition",
+        "year": 2009,
+        "chapter": "5. Students with special educational needs",
+        "pages": "90",
+        "pdf_pages": "90",
+        "url": "https://home.cc.umanitoba.ca/~seifert/EdPsy2009.pdf",
+        "license": "CC BY 3.0",
+        "adaptation": "Parent-facing paraphrase; family applications distinguished in source_summary; not a direct quotation."
+      },
+      "source_summary": "原书要点与家庭应用：虚构案例区分熟词单读与连续阅读。家庭延伸至汉字短句，不作诊断。",
+      "practical_takeaway": "",
+      "topic": "单字和连起来读",
+      "image_source": {
+        "provider": "Pexels",
+        "id": "32589848",
+        "photographer": "Alexander Mass",
+        "url": "https://www.pexels.com/photo/moody-wildflower-meadow-at-dusk-32589848/",
+        "perceptual_hash": "202301051105030b",
+        "width": 1440,
+        "height": 2160
+      },
+      "content_id": "ep-ch05-04",
+      "concept_id": "connected-text-versus-isolated-words"
     }
   ]
 }

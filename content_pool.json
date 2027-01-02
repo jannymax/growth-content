@@ -7712,7 +7712,7 @@
       "id": "ep-ch05-04",
       "concept_id": "connected-text-versus-isolated-words",
       "topic": "单字和连起来读",
-      "status": "ready",
+      "status": "published",
       "quote": {
         "zh-Hans": "有的孩子把一句话里的字逐个挑出来都认识，连起来读却频频停顿。想了解孩子读书卡在哪儿，可以请他读一句没背过的短句，听听哪些词要逐字拼起来，哪些已经能一眼认出。",
         "en": "Some children recognize every character separately yet pause often when reading a sentence. Ask your child to read a short unfamiliar sentence and listen for which words they work out character by character and which they recognize at once.",
@@ -7742,7 +7742,9 @@
         "translations_checked": true,
         "reviewed_at": "2026-12-21",
         "approval": "Editorial review under weekly authorization"
-      }
+      },
+      "published_date": "2027-01-02",
+      "published_at": "2027-01-02T02:17:12Z"
     },
     {
       "id": "ep-ch05-05",
